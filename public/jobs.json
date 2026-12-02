@@ -1,6 +1,6 @@
 {
   "$schema": "./jobs.schema.json",
-  "updatedAt": "2026-12-02T09:03:46.888Z",
+  "updatedAt": "2026-12-02T14:01:27.654Z",
   "region": "North West England plus remote UK",
   "sources": {
     "searched": [
@@ -18,10 +18,10 @@
       "Technojobs"
     ],
     "counts": {
-      "LinkedIn": 159,
-      "Reed": 19,
+      "LinkedIn": 158,
+      "Reed": 20,
       "Totaljobs": 34,
-      "OutsideIR35": 16,
+      "OutsideIR35": 17,
       "WeAreDevelopers": 1,
       "OpenTrain": 1
     },
@@ -29,10 +29,11 @@
     "notes": "21 Nov 2026 20:25 GMT refresh (first published update since 18 Nov 14:25 GMT; 19–21 Nov scheduled runs were interrupted before publish). Reed, Totaljobs/CWJobs, OutsideIR35 and Tavily searched in parallel; LinkedIn searched one page at a time 3–5 s apart (45 search pages, 11 HTTP 429 after a 20 s retry, meaning rate-limited, then that page was given up). Paging used the last published refresh (18 Nov 13:57Z) as the age cutoff, because this file's updatedAt had been stamped by PR 11 at 20:17Z without a data refresh. Verify used the default 20-hour window and 15-minute LinkedIn budget (no --full). SThree Manchester Frontend Developer (linkedin-4491942236) was not added: the advert says it does not represent a live vacancy."
   },
   "newSinceLastRun": [
-    "reed-57630455",
-    "totaljobs-108403981",
-    "outsideir35-YcE5jFYDwR",
-    "outsideir35-27XnR9tSkD"
+    "linkedin-4495176915",
+    "linkedin-4497628031",
+    "linkedin-4487145300",
+    "reed-57641249",
+    "outsideir35-G7woISOTmt"
   ],
   "jobs": [
     {
@@ -437,7 +438,8 @@
         "LinkedIn search Liverpool frontend",
         "LinkedIn search Liverpool react",
         "LinkedIn search Manchester",
-        "LinkedIn search: remote UK"
+        "LinkedIn search: remote UK",
+        "LinkedIn search: Manchester frontend"
       ],
       "aiLevel": 3,
       "aiNote": "AI tools generate code, suggest fixes and review code; unlimited token budget; Claude, Cursor and Codex provided",
@@ -474,7 +476,8 @@
         "LinkedIn search Manchester front end",
         "LinkedIn search Manchester frontend",
         "LinkedIn search Liverpool frontend",
-        "LinkedIn search Manchester"
+        "LinkedIn search Manchester",
+        "LinkedIn search: Manchester frontend"
       ],
       "aiLevel": 3,
       "aiNote": "AI tools generate code, suggest fixes and review code; unlimited token budget; Claude, Cursor and Codex provided",
@@ -507,7 +510,8 @@
         "LinkedIn search: Manchester",
         "LinkedIn search: Preston",
         "LinkedIn search: Warrington",
-        "LinkedIn search Liverpool frontend"
+        "LinkedIn search Liverpool frontend",
+        "LinkedIn search: Manchester frontend"
       ],
       "aiLevel": 2,
       "aiNote": "Desirable: AI-assisted design/dev tools (Claude, Cursor, Figma Make); builds prototypes incl. with AI-assisted tools",
@@ -1590,7 +1594,8 @@
         "LinkedIn search Manchester frontend",
         "LinkedIn search Liverpool react",
         "LinkedIn search remote UK vue",
-        "LinkedIn search Manchester"
+        "LinkedIn search Manchester",
+        "LinkedIn search: Manchester frontend"
       ],
       "aiLevel": 3,
       "aiNote": "Company is AI research/product (AI voice); role in Studio building product around AI capabilities",
@@ -2004,7 +2009,7 @@
       "aiLevel": 4,
       "aiNote": "“embrace AI-native development, using coding agents, automation and modern tooling”; desirable experience developing custom coding agents.",
       "firstSeen": "2026-11-06T16:48:39.574Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "clearance": "None stated",
@@ -2041,7 +2046,7 @@
       "aiLevel": 0,
       "aiNote": "Mentions emerging AI technologies in the stack offer, not day-to-day AI coding tools.",
       "firstSeen": "2026-11-06T16:48:39.574Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "clearance": "Eligible to obtain",
@@ -2080,7 +2085,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T16:48:39.574Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "clearance": "eSC / eDV – eligible to obtain",
@@ -2111,7 +2116,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T18:34:04.365Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "clearance": "None stated",
@@ -2144,7 +2149,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T18:34:04.365Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "clearance": "None stated",
@@ -2283,7 +2288,7 @@
       "aiNote": "Uses AI tooling to automate mundane engineering work; budget covers Claude, Cursor and Codex",
       "claudeMention": "access to Claude, Cursor, and Codex with generous token budgets",
       "firstSeen": "2026-11-06T20:31:50.510Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "title": "Senior Software Engineer",
@@ -2314,7 +2319,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T20:31:50.510Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "title": "Senior Specialist, Full-Stack Engineer",
@@ -2348,7 +2353,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T20:31:50.510Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "title": "Full Stack Engineer",
@@ -2378,7 +2383,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T20:31:50.510Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "title": "Full-Stack Engineer",
@@ -2415,7 +2420,7 @@
       "aiLevel": 4,
       "aiNote": "AI first: the company uses AI to move faster across engineering, growth and operations",
       "firstSeen": "2026-11-06T20:31:50.510Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "title": "Frontend Desktop Engineer (100% remote - Worldwide)",
@@ -2445,7 +2450,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T20:31:50.510Z",
-      "lastChecked": "2026-12-01T14:00:04.537Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "title": "Senior Full-Stack Software Engineer",
@@ -2476,7 +2481,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T20:31:50.510Z",
-      "lastChecked": "2026-12-01T14:00:04.537Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "title": "Software Engineer",
@@ -2510,7 +2515,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T20:31:50.510Z",
-      "lastChecked": "2026-12-01T14:00:04.537Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "title": "Technical Lead",
@@ -2542,7 +2547,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T20:31:50.510Z",
-      "lastChecked": "2026-12-01T14:00:04.537Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4484472488",
@@ -2580,7 +2585,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-01T14:00:04.537Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4488186318",
@@ -2614,7 +2619,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-01T14:00:04.537Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4486232890",
@@ -2659,7 +2664,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-01T14:00:04.537Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4488190458",
@@ -2722,35 +2727,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-01T14:00:04.537Z"
-    },
-    {
-      "id": "linkedin-4487280364",
-      "source": "LinkedIn",
-      "url": "https://uk.linkedin.com/jobs/view/job-4487280364",
-      "posted": "2026-11-04",
-      "foundVia": [
-        "LinkedIn search Manchester angular"
-      ],
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "contractNote": "listed full-time",
-      "modeNote": "Eligible for the hybrid working-from-home policy",
-      "notes": "Martech content squad. Distinct from Offers and In-Play.",
-      "aiLevel": 0,
-      "aiNote": "",
-      "title": "Senior Software Developer, Sports Content",
-      "company": "bet365",
-      "via": "Direct",
-      "location": "Manchester",
-      "region": "north-west",
-      "mode": "Hybrid",
-      "contract": "Not stated",
-      "salary": "Not stated",
-      "stack": "Golang, React, Kafka, SQL, .NET, Node.js, TypeScript, JavaScript, CSS",
-      "kind": "Adjacent",
-      "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-01T14:00:04.537Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4283761912",
@@ -2779,7 +2756,7 @@
       "stack": "TypeScript, React, HTML, CSS, Python",
       "kind": "Adjacent",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-01T14:00:04.537Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4486970104",
@@ -2807,7 +2784,7 @@
       "stack": "Java, Spring, JavaScript, TypeScript, Angular",
       "kind": "Adjacent",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-01T14:00:04.537Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "source": "LinkedIn",
@@ -4356,7 +4333,7 @@
       "aiLevel": 3,
       "aiNote": "\"Champion the adoption of AI-assisted engineering practices, leveraging tools such as GitHub Copilot and agentic workflows\"; hands-on AI tool experience required",
       "firstSeen": "2026-11-16T14:05:54.047Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4491507374",
@@ -4389,7 +4366,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-16T14:05:54.047Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4491573109",
@@ -4457,7 +4434,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4491144818",
@@ -4485,36 +4462,7 @@
       "aiLevel": 3,
       "aiNote": "Responsibilities include \"Writing clean, well-tested code and using AI development tools effectively\"",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
-    },
-    {
-      "id": "linkedin-4491121884",
-      "title": "Software Engineer (Full Stack Product Engineer, Contract x2)",
-      "company": "Build Circle (client: AI-powered language and content solutions company, not named)",
-      "location": "Remote (UK based)",
-      "region": "remote-uk",
-      "mode": "Remote",
-      "modeNote": "\"Location: Remote (UK based)\"; \"Fully remote within the UK\"",
-      "contract": "Contract",
-      "contractNote": "6 months, outside IR35, immediate start",
-      "salary": "Up to £625/day",
-      "posted": "2026-11-17",
-      "stack": "TypeScript, JavaScript, Node.js, React, AWS (Lambda, ECS, API Gateway, S3, DynamoDB, RDS), Terraform, CI/CD",
-      "kind": "Adjacent",
-      "via": "Agency",
-      "source": "LinkedIn",
-      "url": "https://uk.linkedin.com/jobs/view/4491121884",
-      "notes": "Two full stack product engineers for a consultancy client. Must be UK-based with right to work; no sponsorship.",
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "foundVia": [
-        "LinkedIn search: Preston"
-      ],
-      "aiLevel": 4,
-      "aiNote": "\"This is an AI-first role\"; essential: proven hands-on use of AI in your development workflow, used as a core part of building software day to day",
-      "claudeMention": "\"proven, hands-on use of AI in your development workflow (for example Claude Code, Cursor, GitHub Copilot or similar)\"",
-      "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4491779268",
@@ -4627,7 +4575,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4490459135",
@@ -4655,7 +4603,7 @@
         "Tavily"
       ],
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "totaljobs-108328204",
@@ -4677,6 +4625,9 @@
       "notes": "Conversational Search Experience team working across Manchester and Amsterdam; 4 roles available. Same text also on LinkedIn (4489796088). Strong Java backend needed.",
       "clearance": "None stated",
       "clearanceNote": "",
+      "foundVia": [
+        "CWJobs search"
+      ],
       "aiLevel": 4,
       "aiNote": "Work \"directly with Agentic AI (e.g., Claude, Codex, and internal agents)\", defining specs and acceptance criteria \"for AI agents to generate code\", then reviewing, testing and shipping",
       "claudeMention": "\"work directly with Agentic AI (e.g., Claude, Codex, and internal agents)\"",
@@ -4707,7 +4658,7 @@
       "aiNote": "Team stack includes \"AI-assisted coding tools such as Claude\"; tech list names \"AI-assisted coding (Claude)\"",
       "claudeMention": "\"Tech: .NET, TypeScript, React, Azure, AI-assisted coding (Claude)\"",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4489738683",
@@ -4733,7 +4684,7 @@
       "aiNote": "\"Using AI coding tools such as Cursor, Claude Code and Copilot to move faster without cutting corners\"",
       "claudeMention": "\"Using AI coding tools such as Cursor, Claude Code and Copilot to move faster\"",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4486910310",
@@ -4758,7 +4709,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4490875913",
@@ -4907,7 +4858,7 @@
       "aiNote": "\"AI-first approach ... agentic development\"; AI coding assistants such as Claude Code are \"your default way of working\", reviewing and validating AI-generated output",
       "claudeMention": "\"Our engineers use Claude Code daily\"; Claude Code as \"your default way of working\"",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4492418845",
@@ -4937,7 +4888,7 @@
       "aiLevel": 3,
       "aiNote": "\"effective at using AI coding agents to accelerate delivery while critically reviewing what they produce\"; also must be comfortable coding by hand.",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4492936969",
@@ -4971,7 +4922,7 @@
       "aiLevel": 3,
       "aiNote": "\"AI-enabled organisation\"; role includes \"Explore and adopt AI-assisted engineering tools\"; wants \"Confidence using AI-powered engineering tools\"",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4491861333",
@@ -5002,7 +4953,7 @@
       "aiLevel": 2,
       "aiNote": "Lists \"Exploring AI-assisted engineering, agentic development workflows and modern developer tooling\" among duties; no required tools.",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "reed-57590949",
@@ -5147,7 +5098,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4492798933",
@@ -5176,7 +5127,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4492791935",
@@ -5204,7 +5155,7 @@
         "previous unpublished run"
       ],
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "totaljobs-108335049",
@@ -5260,7 +5211,7 @@
         "previous unpublished run"
       ],
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4492161418",
@@ -5288,7 +5239,7 @@
         "previous unpublished run"
       ],
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4492796743",
@@ -5321,7 +5272,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4491351604",
@@ -5350,7 +5301,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4491362076",
@@ -5379,7 +5330,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4488954564",
@@ -5641,7 +5592,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4492805001",
@@ -5670,7 +5621,7 @@
       "aiLevel": 2,
       "aiNote": "\"AI-driven software development\" is listed as a bonus skill, not a core requirement.",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "reed-57551992",
@@ -6075,7 +6026,7 @@
         "LinkedIn search: Liverpool"
       ],
       "firstSeen": "2026-11-23T13:54:41.305Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "totaljobs-108369975",
@@ -6332,7 +6283,7 @@
         "LinkedIn search: Liverpool"
       ],
       "firstSeen": "2026-11-25T08:59:22.457Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4494106952",
@@ -6355,12 +6306,13 @@
       "clearance": "None stated",
       "clearanceNote": "",
       "foundVia": [
-        "LinkedIn search: Manchester"
+        "LinkedIn search: Manchester",
+        "LinkedIn search: Manchester frontend"
       ],
       "aiLevel": 2,
       "aiNote": "Lists \"Interest in applying AI to the development lifecycle\" as a qualification.",
       "firstSeen": "2026-11-25T08:59:22.457Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4494700203",
@@ -6388,7 +6340,7 @@
       "aiLevel": 0,
       "aiNote": "No AI tooling for the job mentioned (AI only mentioned as a caution about using it for applications).",
       "firstSeen": "2026-11-25T08:59:22.457Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4493037554",
@@ -6419,7 +6371,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-25T08:59:22.457Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "outsideir35-5U9Z1nEcxg",
@@ -6477,7 +6429,7 @@
         "LinkedIn search: Liverpool"
       ],
       "firstSeen": "2026-11-25T13:57:19.411Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "outsideir35-TejuxTcuMV",
@@ -6534,7 +6486,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-26T13:49:59.509Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4495273394",
@@ -6557,12 +6509,13 @@
       "notes": "Data and AI team; React/TypeScript application-focused role. Application deadline 8 December 2026.",
       "url": "https://uk.linkedin.com/jobs/view/4495273394",
       "foundVia": [
-        "LinkedIn search: remote UK react"
+        "LinkedIn search: remote UK react",
+        "LinkedIn search: Manchester frontend"
       ],
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-26T13:49:59.509Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "reed-57616409",
@@ -6853,7 +6806,7 @@
         "LinkedIn search: Manchester angular"
       ],
       "firstSeen": "2026-11-27T13:54:53.279Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4493887185",
@@ -6882,7 +6835,7 @@
         "LinkedIn search: Manchester react"
       ],
       "firstSeen": "2026-11-27T13:54:53.279Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "clearance": "None stated",
@@ -6972,7 +6925,7 @@
       "aiLevel": 0,
       "aiNote": "Mentions 'emerging AI capabilities' in the products only; no AI tools for the work.",
       "firstSeen": "2026-11-28T09:21:47.823Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "clearance": "None stated",
@@ -7003,35 +6956,7 @@
       "aiNote": "\"AI-first, agentic development lifecycle\"; AI coding assistants a core part of day-to-day work, reviewing and validating AI-generated code.",
       "claudeMention": "\"using tools such as Claude Code to enhance the way we design, build and deliver software\"",
       "firstSeen": "2026-11-28T09:21:47.823Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
-    },
-    {
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "company": "Experis UK (client: financial services business, not named)",
-      "contract": "Fixed-term",
-      "contractNote": "12 month fixed term contract",
-      "id": "linkedin-4495583492",
-      "kind": "Frontend",
-      "location": "Liverpool or London",
-      "mode": "Hybrid",
-      "modeNote": "\"Working pattern: Hybrid\"",
-      "notes": "Data-rich investment analytics apps built with React/TypeScript and Streamlit on Snowflake.",
-      "posted": "2026-11-27",
-      "region": "north-west",
-      "salary": "Not stated",
-      "source": "LinkedIn",
-      "stack": "React, TypeScript, Snowflake, Streamlit, AG Grid, Highcharts, D3, Plotly",
-      "title": "Front End Engineer",
-      "url": "https://uk.linkedin.com/jobs/view/front-end-engineer-at-experis-uk-4495583492",
-      "via": "Agency",
-      "foundVia": [
-        "Tavily"
-      ],
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-11-28T09:21:47.823Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "clearance": "None stated",
@@ -7062,7 +6987,7 @@
       "aiNote": "Essentials include \"Daily use of Claude Code, backed by strong engineering fundamentals\".",
       "claudeMention": "\"Daily use of Claude Code, backed by strong engineering fundamentals\"",
       "firstSeen": "2026-11-28T09:21:47.823Z",
-      "lastChecked": "2026-12-01T08:56:59.042Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "outsideir35-ONHToWRQgk",
@@ -7149,39 +7074,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-30T14:07:42.671Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
-    },
-    {
-      "id": "linkedin-4495522728",
-      "title": "Senior Frontend Engineer",
-      "company": "Tact (client: an established sports business)",
-      "location": "Wigan",
-      "region": "north-west",
-      "mode": "Hybrid",
-      "modeNote": "\"Hybrid working (2 days a week in the office on average)\"",
-      "contract": "Not stated",
-      "contractNote": "listed full-time",
-      "salary": "Up to £65,000 + bonus",
-      "posted": "2026-11-26",
-      "stack": "React, TypeScript",
-      "via": "Agency",
-      "kind": "Frontend",
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "source": "LinkedIn",
-      "url": "https://uk.linkedin.com/jobs/view/4495522728",
-      "notes": "High-volume digital platforms for a sports business.",
-      "foundVia": [
-        "LinkedIn search: frontend developer North West",
-        "LinkedIn search: front end developer North West",
-        "LinkedIn search: react developer North West",
-        "LinkedIn search: Manchester frontend",
-        "Tavily"
-      ],
-      "aiLevel": 4,
-      "aiNote": "\"AI-first engineering team\"; needs \"hands-on experience with AI-assisted or agentic development\" (but \"isn't about letting AI do all the work\")",
-      "firstSeen": "2026-11-30T14:07:42.671Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4487772333",
@@ -7210,7 +7103,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-30T14:07:42.671Z",
-      "lastChecked": "2026-11-30T14:07:42.671Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "reed-57624627",
@@ -7239,7 +7132,7 @@
       "aiLevel": 3,
       "aiNote": "Ideal candidate profile lists \"Spec and AI driven development\"",
       "firstSeen": "2026-11-30T14:07:42.671Z",
-      "lastChecked": "2026-12-01T14:00:04.537Z"
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     },
     {
       "id": "linkedin-4496726277",
@@ -7261,12 +7154,12 @@
       "notes": "Senior full-stack lead-ish role (leads design, mentors juniors); PHP back end, Angular/Vue front end. Driving licence and DBS required.",
       "clearance": "None stated",
       "clearanceNote": "DBS check required during application (not security clearance)",
-      "aiLevel": 0,
-      "aiNote": "",
       "foundVia": [
         "LinkedIn search: lead developer angular (remote UK)",
         "LinkedIn search: lead angular developer (remote UK)"
       ],
+      "aiLevel": 0,
+      "aiNote": "",
       "firstSeen": "2026-12-01T14:00:04.537Z",
       "lastChecked": "2026-12-01T14:00:04.537Z"
     },
@@ -7411,9 +7304,276 @@
       "aiNote": "",
       "firstSeen": "2026-12-02T09:03:46.888Z",
       "lastChecked": "2026-12-02T09:03:46.888Z"
+    },
+    {
+      "id": "linkedin-4495176915",
+      "title": "Senior Angular Developer",
+      "company": "Isio",
+      "via": "Direct",
+      "location": "Manchester Area",
+      "region": "north-west",
+      "mode": "Hybrid",
+      "modeNote": "\"We can offer a hybrid, flexible approach to work\"",
+      "contract": "Not stated",
+      "contractNote": "listed full-time",
+      "salary": "Not stated",
+      "posted": "2026-12-02",
+      "stack": "Angular (v16+), TypeScript, D3.js, SVG data visualisation, shared UI libraries",
+      "kind": "Frontend",
+      "source": "LinkedIn",
+      "url": "https://uk.linkedin.com/jobs/view/4495176915",
+      "notes": "Senior IC role in frontend team at pensions/wealth advisory firm (after acquiring Collidr); mentoring juniors.",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "aiLevel": 3,
+      "aiNote": "Requires \"proven ability integrating AI tools such as Claude Code into workflows\".",
+      "claudeMention": "\"Proven ability integrating AI tools such as Claude Code into workflows\"",
+      "foundVia": [
+        "LinkedIn search: North West angular"
+      ],
+      "firstSeen": "2026-12-02T14:01:27.654Z",
+      "lastChecked": "2026-12-02T14:01:27.654Z"
+    },
+    {
+      "id": "linkedin-4497628031",
+      "title": "Senior Frontend Developer",
+      "company": "Tact (client not named)",
+      "via": "Agency",
+      "location": "Wigan",
+      "region": "north-west",
+      "mode": "Hybrid",
+      "modeNote": "\"Wigan (hybrid)\"; days not stated",
+      "contract": "Not stated",
+      "contractNote": "listed full-time",
+      "salary": "Up to £65,000 + bonus",
+      "posted": "2026-12-02",
+      "stack": "React, TypeScript",
+      "kind": "Frontend",
+      "source": "LinkedIn",
+      "url": "https://uk.linkedin.com/jobs/view/4497628031",
+      "notes": "Live-sport engagement platform (500,000+ customers); real-time, performance-focused.",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "aiLevel": 4,
+      "aiNote": "\"AI-first engineering environment\"; AI embedded in the development process; needs AI-assisted development experience.",
+      "foundVia": [
+        "LinkedIn search: North West frontend"
+      ],
+      "firstSeen": "2026-12-02T14:01:27.654Z",
+      "lastChecked": "2026-12-02T14:01:27.654Z"
+    },
+    {
+      "id": "linkedin-4487145300",
+      "title": "Senior Software Engineer (FE Focus)",
+      "company": "Cambridge Spark",
+      "via": "Direct",
+      "location": "United Kingdom (home based)",
+      "region": "remote-uk",
+      "mode": "Remote",
+      "modeNote": "\"Home based with occasional travel to the London office\"; \"strictly UK-based\"",
+      "contract": "Not stated",
+      "contractNote": "listed full-time",
+      "salary": "Not stated (depending on experience)",
+      "posted": "2026-11-11",
+      "stack": "React / Vue (bonus), front-end/UX, TDD",
+      "kind": "Frontend",
+      "source": "LinkedIn",
+      "url": "https://uk.linkedin.com/jobs/view/4487145300",
+      "notes": "EDUKATE.ai edtech platform, Internal Experience pod; must have UK right to work, no sponsorship as standard. Posted date approximate (\"3 weeks ago\").",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "aiLevel": 4,
+      "aiNote": "\"Bring an AI-first approach\": use AI tooling actively in prototyping, agentic coding and accelerating delivery, and coach the team in it.",
+      "foundVia": [
+        "LinkedIn search: remote UK frontend"
+      ],
+      "firstSeen": "2026-12-02T14:01:27.654Z",
+      "lastChecked": "2026-12-02T14:01:27.654Z"
+    },
+    {
+      "id": "reed-57641249",
+      "title": "React Native Developer",
+      "company": "Adria Solutions (client not named)",
+      "via": "Agency",
+      "location": "Manchester",
+      "region": "north-west",
+      "mode": "Hybrid",
+      "modeNote": "\"Manchester | Hybrid working\"",
+      "contract": "Permanent",
+      "contractNote": "Permanent, full-time",
+      "salary": "£70,000–£80,000 (negotiable)",
+      "posted": "2026-12-02",
+      "stack": "React Native, TypeScript, JavaScript, React, Redux, REST APIs, Expo (bonus)",
+      "kind": "Adjacent",
+      "source": "Reed",
+      "url": "https://www.reed.co.uk/jobs/react-native-developer/57641249",
+      "notes": "Startup flagship iOS/Android app, working with founders. Also on Totaljobs (108409294).",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "aiLevel": 0,
+      "aiNote": "",
+      "foundVia": [
+        "Reed search",
+        "Totaljobs search"
+      ],
+      "firstSeen": "2026-12-02T14:01:27.654Z",
+      "lastChecked": "2026-12-02T14:01:27.654Z"
+    },
+    {
+      "id": "outsideir35-G7woISOTmt",
+      "title": "Frontend Developer",
+      "company": "Not stated (OIR35+ listing)",
+      "via": "Agency",
+      "location": "London Area (Remote)",
+      "region": "remote-uk",
+      "mode": "Remote",
+      "modeNote": "\"two fully remote Frontend Developers\"",
+      "contract": "Contract",
+      "contractNote": "Outside IR35",
+      "salary": "£400/day",
+      "posted": "2026-12-02",
+      "stack": "JavaScript, TypeScript, bespoke front-end framework",
+      "kind": "Frontend",
+      "source": "OutsideIR35",
+      "url": "https://outsideir35.org.uk/jobs/frontend-developer/G7woISOTmt",
+      "notes": "Two roles adapting an existing web app for localisation and enhancements. Company name hidden unless unlocked; agency vs direct not stated.",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "aiLevel": 0,
+      "aiNote": "",
+      "foundVia": [
+        "OutsideIR35 search"
+      ],
+      "firstSeen": "2026-12-02T14:01:27.654Z",
+      "lastChecked": "2026-12-02T14:01:27.654Z"
     }
   ],
   "closed": [
+    {
+      "id": "linkedin-4487280364",
+      "source": "LinkedIn",
+      "url": "https://uk.linkedin.com/jobs/view/job-4487280364",
+      "posted": "2026-11-04",
+      "foundVia": [
+        "LinkedIn search Manchester angular"
+      ],
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "contractNote": "listed full-time",
+      "modeNote": "Eligible for the hybrid working-from-home policy",
+      "notes": "Martech content squad. Distinct from Offers and In-Play.",
+      "aiLevel": 0,
+      "aiNote": "",
+      "title": "Senior Software Developer, Sports Content",
+      "company": "bet365",
+      "via": "Direct",
+      "location": "Manchester",
+      "region": "north-west",
+      "mode": "Hybrid",
+      "contract": "Not stated",
+      "salary": "Not stated",
+      "stack": "Golang, React, Kafka, SQL, .NET, Node.js, TypeScript, JavaScript, CSS",
+      "kind": "Adjacent",
+      "firstSeen": "2026-11-07T11:36:39.956Z",
+      "lastChecked": "2026-12-02T14:01:27.654Z",
+      "closedAt": "2026-12-02T14:01:27.654Z",
+      "closedReason": "page says \"No longer accepting applications\""
+    },
+    {
+      "id": "linkedin-4491121884",
+      "title": "Software Engineer (Full Stack Product Engineer, Contract x2)",
+      "company": "Build Circle (client: AI-powered language and content solutions company, not named)",
+      "location": "Remote (UK based)",
+      "region": "remote-uk",
+      "mode": "Remote",
+      "modeNote": "\"Location: Remote (UK based)\"; \"Fully remote within the UK\"",
+      "contract": "Contract",
+      "contractNote": "6 months, outside IR35, immediate start",
+      "salary": "Up to £625/day",
+      "posted": "2026-11-17",
+      "stack": "TypeScript, JavaScript, Node.js, React, AWS (Lambda, ECS, API Gateway, S3, DynamoDB, RDS), Terraform, CI/CD",
+      "kind": "Adjacent",
+      "via": "Agency",
+      "source": "LinkedIn",
+      "url": "https://uk.linkedin.com/jobs/view/4491121884",
+      "notes": "Two full stack product engineers for a consultancy client. Must be UK-based with right to work; no sponsorship.",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "foundVia": [
+        "LinkedIn search: Preston"
+      ],
+      "aiLevel": 4,
+      "aiNote": "\"This is an AI-first role\"; essential: proven hands-on use of AI in your development workflow, used as a core part of building software day to day",
+      "claudeMention": "\"proven, hands-on use of AI in your development workflow (for example Claude Code, Cursor, GitHub Copilot or similar)\"",
+      "firstSeen": "2026-11-18T08:57:47.922Z",
+      "lastChecked": "2026-12-02T14:01:27.654Z",
+      "closedAt": "2026-12-02T14:01:27.654Z",
+      "closedReason": "HTTP 404"
+    },
+    {
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "company": "Experis UK (client: financial services business, not named)",
+      "contract": "Fixed-term",
+      "contractNote": "12 month fixed term contract",
+      "id": "linkedin-4495583492",
+      "kind": "Frontend",
+      "location": "Liverpool or London",
+      "mode": "Hybrid",
+      "modeNote": "\"Working pattern: Hybrid\"",
+      "notes": "Data-rich investment analytics apps built with React/TypeScript and Streamlit on Snowflake.",
+      "posted": "2026-11-27",
+      "region": "north-west",
+      "salary": "Not stated",
+      "source": "LinkedIn",
+      "stack": "React, TypeScript, Snowflake, Streamlit, AG Grid, Highcharts, D3, Plotly",
+      "title": "Front End Engineer",
+      "url": "https://uk.linkedin.com/jobs/view/front-end-engineer-at-experis-uk-4495583492",
+      "via": "Agency",
+      "foundVia": [
+        "Tavily"
+      ],
+      "aiLevel": 0,
+      "aiNote": "",
+      "firstSeen": "2026-11-28T09:21:47.823Z",
+      "lastChecked": "2026-12-02T14:01:27.654Z",
+      "closedAt": "2026-12-02T14:01:27.654Z",
+      "closedReason": "HTTP 404"
+    },
+    {
+      "id": "linkedin-4495522728",
+      "title": "Senior Frontend Engineer",
+      "company": "Tact (client: an established sports business)",
+      "location": "Wigan",
+      "region": "north-west",
+      "mode": "Hybrid",
+      "modeNote": "\"Hybrid working (2 days a week in the office on average)\"",
+      "contract": "Not stated",
+      "contractNote": "listed full-time",
+      "salary": "Up to £65,000 + bonus",
+      "posted": "2026-11-26",
+      "stack": "React, TypeScript",
+      "via": "Agency",
+      "kind": "Frontend",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "source": "LinkedIn",
+      "url": "https://uk.linkedin.com/jobs/view/4495522728",
+      "notes": "High-volume digital platforms for a sports business.",
+      "foundVia": [
+        "LinkedIn search: frontend developer North West",
+        "LinkedIn search: front end developer North West",
+        "LinkedIn search: react developer North West",
+        "LinkedIn search: Manchester frontend",
+        "Tavily"
+      ],
+      "aiLevel": 4,
+      "aiNote": "\"AI-first engineering team\"; needs \"hands-on experience with AI-assisted or agentic development\" (but \"isn't about letting AI do all the work\")",
+      "firstSeen": "2026-11-30T14:07:42.671Z",
+      "lastChecked": "2026-12-02T14:01:27.654Z",
+      "closedAt": "2026-12-02T14:01:27.654Z",
+      "closedReason": "HTTP 404"
+    },
     {
       "clearance": "None stated",
       "clearanceNote": "",
@@ -17898,66 +18058,6 @@
       "firstSeen": "2026-10-31T09:07:31.273Z",
       "closedAt": "2026-11-02T14:26:20.320Z",
       "closedReason": "page says \"No longer accepting applications\""
-    },
-    {
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "company": "Maxwell Bond (client not named)",
-      "contract": "Not stated",
-      "contractNote": "listed full-time",
-      "id": "linkedin-4480025750",
-      "kind": "Frontend",
-      "location": "Liverpool city centre",
-      "mode": "Hybrid",
-      "modeNote": "hybrid, days not stated",
-      "notes": "Greenfield product team at a Liverpool tech business.",
-      "posted": "2026-10-22",
-      "region": "north-west",
-      "salary": "Up to £75,000",
-      "source": "LinkedIn",
-      "stack": "React, TypeScript, Next.js",
-      "title": "Senior Frontend Developer",
-      "url": "https://uk.linkedin.com/jobs/view/senior-frontend-developer-at-maxwell-bond-4480025750",
-      "via": "Agency",
-      "foundVia": [
-        "LinkedIn search: Liverpool",
-        "LinkedIn search: Manchester",
-        "LinkedIn search: remote UK"
-      ],
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-10-30T13:10:52Z",
-      "closedAt": "2026-11-02T12:28:35.088Z",
-      "closedReason": "page says \"No longer accepting applications\""
-    },
-    {
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "company": "4Square Recruitment (client: a cyber security consultancy)",
-      "contract": "Permanent",
-      "contractNote": "full-time",
-      "id": "reed-57509355",
-      "kind": "Adjacent",
-      "location": "Remote (UK)",
-      "mode": "Remote",
-      "modeNote": "\"Remote | Full-time\"",
-      "notes": "Full-stack; around 3–4+ years JavaScript experience asked for.",
-      "posted": "2026-10-30",
-      "region": "remote-uk",
-      "salary": "£40,000–£50,000",
-      "source": "Reed",
-      "stack": "React, Node.js, JavaScript, REST APIs, SQL/NoSQL",
-      "title": "Software Developer (React.JS, Node.JS, Git, REST API, Web Security, OWASP)",
-      "url": "https://www.reed.co.uk/jobs/software-developer-reactjs-nodejs-git-rest-api-web-security-owasp/57509355",
-      "via": "Agency",
-      "aiLevel": 0,
-      "aiNote": "",
-      "foundVia": [
-        "Reed search: remote"
-      ],
-      "firstSeen": "2026-10-31T14:11:13.843Z",
-      "closedAt": "2026-11-02T10:31:51.956Z",
-      "closedReason": "HTTP 404"
     }
   ]
 }
