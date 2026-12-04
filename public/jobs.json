@@ -1,6 +1,6 @@
 {
   "$schema": "./jobs.schema.json",
-  "updatedAt": "2026-12-04T13:50:46.055Z",
+  "updatedAt": "2026-12-04T17:21:38.547Z",
   "region": "North West England plus remote UK",
   "sources": {
     "searched": [
@@ -18,7 +18,7 @@
       "Technojobs"
     ],
     "counts": {
-      "LinkedIn": 140,
+      "LinkedIn": 139,
       "Reed": 20,
       "Totaljobs": 35,
       "OutsideIR35": 15,
@@ -28,9 +28,7 @@
     "verifiedOn": "2026-11-10",
     "notes": "21 Nov 2026 20:25 GMT refresh (first published update since 18 Nov 14:25 GMT; 19–21 Nov scheduled runs were interrupted before publish). Reed, Totaljobs/CWJobs, OutsideIR35 and Tavily searched in parallel; LinkedIn searched one page at a time 3–5 s apart (45 search pages, 11 HTTP 429 after a 20 s retry, meaning rate-limited, then that page was given up). Paging used the last published refresh (18 Nov 13:57Z) as the age cutoff, because this file's updatedAt had been stamped by PR 11 at 20:17Z without a data refresh. Verify used the default 20-hour window and 15-minute LinkedIn budget (no --full). SThree Manchester Frontend Developer (linkedin-4491942236) was not added: the advert says it does not represent a live vacancy."
   },
-  "newSinceLastRun": [
-    "linkedin-4497516438"
-  ],
+  "newSinceLastRun": [],
   "jobs": [
     {
       "clearance": "eSC / eDV – eligible to obtain",
@@ -6726,7 +6724,9 @@
       "aiNote": "",
       "firstSeen": "2026-12-04T08:52:27.859Z",
       "lastChecked": "2026-12-04T08:52:27.859Z"
-    },
+    }
+  ],
+  "closed": [
     {
       "id": "linkedin-4497516438",
       "source": "LinkedIn",
@@ -6753,10 +6753,10 @@
       "aiLevel": 0,
       "aiNote": "No AI coding tools mentioned; the work builds and reviews coding tasks for AI evaluation.",
       "firstSeen": "2026-12-04T13:50:46.055Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z"
-    }
-  ],
-  "closed": [
+      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "closedAt": "2026-12-04T17:21:38.547Z",
+      "closedReason": "Ian asked to exclude all Crossing Hurdles roles (4 Dec 2026)."
+    },
     {
       "clearance": "None stated",
       "clearanceNote": "",
