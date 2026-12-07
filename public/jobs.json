@@ -1,6 +1,6 @@
 {
   "$schema": "./jobs.schema.json",
-  "updatedAt": "2026-12-04T17:21:38.547Z",
+  "updatedAt": "2026-12-07T08:54:21.916Z",
   "region": "North West England plus remote UK",
   "sources": {
     "searched": [
@@ -18,10 +18,10 @@
       "Technojobs"
     ],
     "counts": {
-      "LinkedIn": 139,
-      "Reed": 20,
-      "Totaljobs": 35,
-      "OutsideIR35": 15,
+      "LinkedIn": 137,
+      "Totaljobs": 34,
+      "Reed": 18,
+      "OutsideIR35": 14,
       "WeAreDevelopers": 1,
       "OpenTrain": 1
     },
@@ -78,88 +78,6 @@
       "aiNote": "",
       "firstSeen": "2026-10-30T13:10:52Z",
       "lastChecked": "2026-12-04T13:50:46.055Z"
-    },
-    {
-      "clearance": "None stated",
-      "clearanceNote": "Government experience required; doesn't mention clearance",
-      "company": "Opus Recruitment Solutions (client not named)",
-      "contract": "Contract",
-      "contractNote": "12 months, inside IR35",
-      "id": "reed-57422837",
-      "kind": "Frontend",
-      "location": "Greater Manchester (or Leeds, Newcastle)",
-      "mode": "Hybrid",
-      "modeNote": "once or twice a week onsite",
-      "notes": "Government experience required. Short listing text.",
-      "posted": "2026-10-05",
-      "region": "north-west",
-      "salary": "£430/day",
-      "source": "Reed",
-      "stack": "JavaScript, Node.js",
-      "title": "Frontend Developer (inside IR35)",
-      "url": "https://www.reed.co.uk/jobs/frontend-developer-inside-ir35-once-or-twice-a-week-onsite-in-manchester-leeds-or-newcastle/57422837",
-      "via": "Agency",
-      "foundVia": [
-        "Reed search",
-        "Reed search: remote",
-        "Reed search: fe-cheshire",
-        "Reed search: fe-liv2",
-        "Reed search: react-liv",
-        "Reed search: fe-manc",
-        "Reed search: fe-liv",
-        "Reed search: fe-lancs",
-        "Reed search: react-manc",
-        "Reed search: front-manc",
-        "Reed search: manchester frontend-developer",
-        "Reed search: liverpool frontend-developer",
-        "Reed search: preston frontend-developer",
-        "Reed search: warrington frontend-developer",
-        "Reed search: blackburn frontend-developer",
-        "Reed search: manchester front-end-developer",
-        "Reed search: liverpool front-end-developer",
-        "Reed search: preston front-end-developer",
-        "Reed search: warrington front-end-developer",
-        "Reed search: blackburn front-end-developer",
-        "Reed search: manchester react-developer",
-        "Reed search: liverpool react-developer",
-        "Reed search: preston react-developer",
-        "Reed search: warrington react-developer",
-        "Reed search: blackburn react-developer",
-        "Reed search: manchester angular-developer",
-        "Reed search: liverpool angular-developer",
-        "Reed search: preston angular-developer",
-        "Reed search: warrington angular-developer",
-        "Reed search: blackburn angular-developer",
-        "Reed search: liverpool vue-developer",
-        "Reed search: warrington vue-developer",
-        "Reed search: blackburn vue-developer",
-        "Reed search: manchester full-stack-developer",
-        "Reed search: liverpool full-stack-developer",
-        "Reed search: warrington full-stack-developer",
-        "Reed search: blackburn full-stack-developer",
-        "Reed search: manchester typescript-developer",
-        "Reed search: liverpool typescript-developer",
-        "Reed search: preston typescript-developer",
-        "Reed search: warrington typescript-developer",
-        "Reed search: blackburn typescript-developer",
-        "Reed search: manchester javascript-developer",
-        "Reed search: liverpool javascript-developer",
-        "Reed search: preston javascript-developer",
-        "Reed search: warrington javascript-developer",
-        "Reed search: blackburn javascript-developer",
-        "Reed search: manchester web-developer",
-        "Reed search: liverpool web-developer",
-        "Reed search: preston web-developer",
-        "Reed search: warrington web-developer",
-        "Reed search: blackburn web-developer",
-        "Reed search: liverpool ui-developer",
-        "Reed search: manchester vue-developer",
-        "Reed search: preston vue-developer"
-      ],
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-10-30T13:10:52Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
     },
     {
       "clearance": "None stated",
@@ -468,46 +386,6 @@
     {
       "clearance": "None stated",
       "clearanceNote": "",
-      "company": "Tenth Revolution Group (client: a retail company)",
-      "contract": "Contract",
-      "contractNote": "6 months, outside IR35",
-      "id": "reed-57486774",
-      "kind": "Adjacent",
-      "location": "Remote (UK)",
-      "mode": "Remote",
-      "modeNote": "\"6 month contract, fully remote\"",
-      "notes": "Senior full-stack role on an ecommerce order fulfilment team.",
-      "posted": "2026-10-23",
-      "region": "remote-uk",
-      "salary": "Up to £350/day",
-      "source": "Reed",
-      "stack": "React, TypeScript, C#, .NET, Azure",
-      "title": "Full Stack Developer (.NET React)",
-      "url": "https://www.reed.co.uk/jobs/full-stack-developer-net-react/57486774",
-      "via": "Agency",
-      "foundVia": [
-        "Reed search: remote",
-        "Reed search",
-        "Reed search: fe-remote",
-        "Reed search: react-remote",
-        "Reed search: remote-react",
-        "Reed search: remote UK frontend-developer",
-        "Reed search: remote UK react-developer",
-        "Reed search: remote UK angular-developer",
-        "Reed search: remote UK full-stack-developer",
-        "Reed search: remote UK ui-developer",
-        "Reed search: remote UK node-developer",
-        "Reed search: remote UK front-end-developer",
-        "Reed search: remote UK typescript-developer"
-      ],
-      "aiLevel": 4,
-      "aiNote": "Engineering function \"uses agentic AI tools throughout its development process\"",
-      "firstSeen": "2026-10-31T14:11:13.843Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
-    },
-    {
-      "clearance": "None stated",
-      "clearanceNote": "",
       "company": "Pasiflora AI",
       "contract": "Contract",
       "contractNote": "\"Global | Contract\"; project-based, on your own schedule; LinkedIn lists full-time",
@@ -591,7 +469,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-01T09:04:32.000Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "clearance": "None stated",
@@ -928,7 +806,7 @@
       "aiLevel": 0,
       "aiNote": "Builds GenAI/LLM products (RAG, agents) but says nothing about using AI tools to code.",
       "firstSeen": "2026-11-03T14:26:21.576Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "clearance": "None stated",
@@ -998,7 +876,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-04T16:23:57.803Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "clearance": "None stated",
@@ -1482,7 +1360,7 @@
       "aiLevel": 2,
       "aiNote": "Interest in AI-assisted software development practices",
       "firstSeen": "2026-11-06T10:25:24.531Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "outsideir35-tcM6S29PZr",
@@ -1519,7 +1397,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T12:26:13.983Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "reed-57538285",
@@ -1619,7 +1497,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T12:26:13.983Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "clearance": "None stated",
@@ -1827,7 +1705,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T18:34:04.365Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "clearance": "None stated",
@@ -1860,7 +1738,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T18:34:04.365Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "title": "Staff Software Engineer, Product Engineering - UK",
@@ -2088,7 +1966,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T20:31:50.510Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "title": "Technical Lead",
@@ -2120,7 +1998,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T20:31:50.510Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4484472488",
@@ -2158,7 +2036,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4488186318",
@@ -2192,7 +2070,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4486232890",
@@ -2237,7 +2115,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4485812523",
@@ -2269,7 +2147,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4283761912",
@@ -2298,35 +2176,7 @@
       "stack": "TypeScript, React, HTML, CSS, Python",
       "kind": "Adjacent",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
-    },
-    {
-      "id": "linkedin-4486970104",
-      "source": "LinkedIn",
-      "url": "https://uk.linkedin.com/jobs/view/job-4486970104",
-      "posted": "2026-11-06",
-      "foundVia": [
-        "LinkedIn search Manchester fullstack"
-      ],
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "contractNote": "listed full-time",
-      "modeNote": "",
-      "notes": "Senior vice president full-stack seat in Manchester. Distinct from the BNY vice president and senior specialist listings. Office pattern not stated.",
-      "aiLevel": 0,
-      "aiNote": "",
-      "title": "Full-Stack Engineer",
-      "company": "Archer (for BNY)",
-      "via": "Agency",
-      "location": "Manchester",
-      "region": "north-west",
-      "mode": "Not stated",
-      "contract": "Not stated",
-      "salary": "Not stated",
-      "stack": "Java, Spring, JavaScript, TypeScript, Angular",
-      "kind": "Adjacent",
-      "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "source": "LinkedIn",
@@ -2364,7 +2214,7 @@
       "aiNote": "AI-first engineering; AI tooling is core to how they design, build and ship",
       "claudeMention": "every engineer is provisioned with Claude Code and Copilot from day one",
       "firstSeen": "2026-11-07T13:25:37.403Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "source": "LinkedIn",
@@ -2394,7 +2244,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T13:25:37.403Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "source": "LinkedIn",
@@ -2424,7 +2274,7 @@
       "stack": "React, Next.js, TypeScript, Python or Java",
       "kind": "Adjacent",
       "firstSeen": "2026-11-07T13:25:37.403Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "wearedevelopers-4596035",
@@ -2452,7 +2302,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T13:25:37.403Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4488780077",
@@ -2483,7 +2333,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-08T11:26:25.374Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "opentrain-cmw6nscfk002v08jn8fsp2658",
@@ -2511,7 +2361,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-08T11:26:25.374Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "clearance": "None stated",
@@ -2539,7 +2389,7 @@
         "LinkedIn posting re-check"
       ],
       "firstSeen": "2026-11-09T09:20:01.497Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "clearance": "None stated",
@@ -2570,7 +2420,7 @@
         "LinkedIn search: Preston"
       ],
       "firstSeen": "2026-11-09T09:20:01.497Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "clearance": "None stated",
@@ -2635,7 +2485,7 @@
         "LinkedIn search: Warrington"
       ],
       "firstSeen": "2026-11-09T09:20:01.497Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4487163376",
@@ -2791,7 +2641,7 @@
       "aiNote": "\"Leverage AI-powered development tools to improve productivity\"; wants practical experience with AI-assisted tools and an \"AI-Driven Development Mindset\".",
       "claudeMention": "\"AI-assisted development tools such as Claude, GitHub Copilot, or similar platforms\"",
       "firstSeen": "2026-11-10T14:19:55.364Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "reed-57552688",
@@ -2821,7 +2671,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-10T14:19:55.364Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4489919035",
@@ -2884,7 +2734,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-11T14:20:23.242Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108312930",
@@ -2914,7 +2764,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-11T14:20:23.242Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4489930909",
@@ -2976,7 +2826,7 @@
       "aiLevel": 2,
       "aiNote": "Lists \"experience with AI-assisted development tools and IDE integrations, such as GitHub Copilot\" among wanted experience.",
       "firstSeen": "2026-11-12T09:26:52.372Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "reed-57558641",
@@ -3005,7 +2855,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-12T09:26:52.372Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "reed-57558410",
@@ -3033,7 +2883,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-12T09:26:52.372Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4489017664",
@@ -3273,7 +3123,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-13T09:23:26.851Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108318204",
@@ -3302,7 +3152,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-13T09:23:26.851Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4488571575",
@@ -3632,36 +3482,7 @@
         "LinkedIn search: remote UK"
       ],
       "firstSeen": "2026-11-15T09:32:19.783Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
-    },
-    {
-      "id": "totaljobs-108325624",
-      "title": "Full Stack Engineer – React & Java",
-      "company": "Computer Futures (client: \"leading global digital organisation\", not named)",
-      "location": "Manchester",
-      "region": "north-west",
-      "mode": "Hybrid",
-      "modeNote": "\"hybrid, 2 days per week onsite\"; must live commutably near Manchester",
-      "contract": "Contract",
-      "contractNote": "Temporary contract",
-      "salary": "Up to £557/day",
-      "posted": "2026-11-16",
-      "stack": "Java, Spring Boot, React, TypeScript, JavaScript, Next.js (relevant)",
-      "kind": "Adjacent",
-      "via": "Agency",
-      "source": "Totaljobs",
-      "url": "https://www.totaljobs.com/job/full-stack-engineer-react-java/computer-futures-job108325624",
-      "notes": "Reposted: an earlier LinkedIn listing of this role closed on 5 Nov. Greenfield product build; Java/Spring Boot is non-negotiable.",
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "foundVia": [
-        "CWJobs search",
-        "Totaljobs search"
-      ],
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-11-16T09:18:42.899Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108325604",
@@ -3691,7 +3512,7 @@
       "aiNote": "\"Focus: AI-assisted software development\"; role uses \"Agentic AI tools such as Claude, Codex, and other AI agents to accelerate development\"; AI-tool experience wanted",
       "claudeMention": "\"use of Agentic AI tools such as Claude, Codex, and other AI agents to accelerate development\"",
       "firstSeen": "2026-11-16T14:05:54.047Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4489756544",
@@ -3723,7 +3544,7 @@
       "aiLevel": 3,
       "aiNote": "\"Champion the adoption of AI-assisted engineering practices, leveraging tools such as GitHub Copilot and agentic workflows\"; hands-on AI tool experience required",
       "firstSeen": "2026-11-16T14:05:54.047Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4491507374",
@@ -3756,7 +3577,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-16T14:05:54.047Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4491573109",
@@ -3791,7 +3612,7 @@
       "aiLevel": 3,
       "aiNote": "Responsibilities include \"review AI-generated frontend code\"; wants interest in \"AI-assisted engineering tools and coding agents\" as part of development",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4490962109",
@@ -3824,7 +3645,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4491144818",
@@ -3852,7 +3673,7 @@
       "aiLevel": 3,
       "aiNote": "Responsibilities include \"Writing clean, well-tested code and using AI development tools effectively\"",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4491779268",
@@ -3881,7 +3702,7 @@
       "aiLevel": 2,
       "aiNote": "Desirable: \"Experience with AI tooling or AI coding assistants\"",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108328813",
@@ -3910,7 +3731,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108337623",
@@ -3938,7 +3759,7 @@
       "aiLevel": 3,
       "aiNote": "Wants \"Hands-on AI development using modern tools and IDEs (e.g., Windsurf)\"; Windsurf listed in team tooling",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4491135426",
@@ -3966,7 +3787,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4490459135",
@@ -3994,7 +3815,7 @@
         "Tavily"
       ],
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108328204",
@@ -4023,7 +3844,7 @@
       "aiNote": "Work \"directly with Agentic AI (e.g., Claude, Codex, and internal agents)\", defining specs and acceptance criteria \"for AI agents to generate code\", then reviewing, testing and shipping",
       "claudeMention": "\"work directly with Agentic AI (e.g., Claude, Codex, and internal agents)\"",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4489738683",
@@ -4049,7 +3870,7 @@
       "aiNote": "\"Using AI coding tools such as Cursor, Claude Code and Copilot to move faster without cutting corners\"",
       "claudeMention": "\"Using AI coding tools such as Cursor, Claude Code and Copilot to move faster\"",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4486910310",
@@ -4074,7 +3895,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4490875913",
@@ -4102,7 +3923,7 @@
         "LinkedIn search: Preston"
       ],
       "firstSeen": "2026-11-18T13:57:46.891Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4490880769",
@@ -4130,7 +3951,7 @@
         "LinkedIn search: Manchester"
       ],
       "firstSeen": "2026-11-18T13:57:46.891Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108340133",
@@ -4159,7 +3980,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-18T13:57:46.891Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4492174479",
@@ -4194,7 +4015,7 @@
       "aiNote": "\"AI-first approach ... agentic development\"; AI coding assistants such as Claude Code are \"your default way of working\", reviewing and validating AI-generated output",
       "claudeMention": "\"Our engineers use Claude Code daily\"; Claude Code as \"your default way of working\"",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4492418845",
@@ -4224,7 +4045,7 @@
       "aiLevel": 3,
       "aiNote": "\"effective at using AI coding agents to accelerate delivery while critically reviewing what they produce\"; also must be comfortable coding by hand.",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4492936969",
@@ -4258,7 +4079,7 @@
       "aiLevel": 3,
       "aiNote": "\"AI-enabled organisation\"; role includes \"Explore and adopt AI-assisted engineering tools\"; wants \"Confidence using AI-powered engineering tools\"",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4491861333",
@@ -4289,7 +4110,7 @@
       "aiLevel": 2,
       "aiNote": "Lists \"Exploring AI-assisted engineering, agentic development workflows and modern developer tooling\" among duties; no required tools.",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "reed-57590949",
@@ -4318,7 +4139,7 @@
       "aiLevel": 3,
       "aiNote": "\"You'll use AI coding tools in your day-to-day work\"; \"Confidence using AI coding tools in a commercial development workflow\" required.",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108347128",
@@ -4348,7 +4169,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108346659",
@@ -4377,7 +4198,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108348249",
@@ -4406,7 +4227,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4491606469",
@@ -4434,7 +4255,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4492798933",
@@ -4463,7 +4284,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4492791935",
@@ -4491,7 +4312,7 @@
         "previous unpublished run"
       ],
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108335049",
@@ -4519,7 +4340,7 @@
         "previous unpublished run"
       ],
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4492172547",
@@ -4547,7 +4368,7 @@
         "previous unpublished run"
       ],
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4492161418",
@@ -4575,7 +4396,7 @@
         "previous unpublished run"
       ],
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4492796743",
@@ -4608,7 +4429,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4491351604",
@@ -4637,7 +4458,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4491362076",
@@ -4666,7 +4487,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4488954564",
@@ -4694,7 +4515,7 @@
         "previous unpublished run"
       ],
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "reed-57562516",
@@ -4722,7 +4543,7 @@
         "Reed search"
       ],
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108358397",
@@ -4752,7 +4573,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "outsideir35-cP5ROyHgNb",
@@ -4782,7 +4603,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "outsideir35-vAgjCQ16Tc",
@@ -4811,7 +4632,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "outsideir35-biw8dnmSAb",
@@ -4840,7 +4661,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "outsideir35-27KMdeXh0q",
@@ -4869,7 +4690,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4459928943",
@@ -4900,7 +4721,7 @@
       "aiNote": "\"hand day-to-day anymore - agents do; we direct\"; \"Directing parallel agent sessions to deliver work\"; \"You work AI-natively as a default, using tools like Claude Code, plugins and skills fluently.\"",
       "claudeMention": "\"You work AI-natively as a default, using tools like Claude Code, plugins and skills fluently.\"",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4492805001",
@@ -4929,7 +4750,7 @@
       "aiLevel": 2,
       "aiNote": "\"AI-driven software development\" is listed as a bonus skill, not a core requirement.",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "reed-57551992",
@@ -4957,7 +4778,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "reed-57552447",
@@ -4985,7 +4806,7 @@
         "Reed search"
       ],
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "reed-57519183",
@@ -5013,7 +4834,7 @@
         "Reed search"
       ],
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108322522",
@@ -5042,7 +4863,7 @@
       "aiLevel": 3,
       "aiNote": "\"AI and automation: Evaluate AI coding tools, build repeatable workflows, coach the team and measure the impact on delivery\"",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108313377",
@@ -5072,7 +4893,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108349328",
@@ -5101,7 +4922,7 @@
       "aiLevel": 3,
       "aiNote": "\"You'll use AI coding tools in your day-to-day work\"; confidence using AI coding tools in a commercial workflow required",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108316744",
@@ -5130,7 +4951,7 @@
       "aiLevel": 2,
       "aiNote": "\"Interest in applying AI to the development lifecycle\"",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108296885",
@@ -5159,7 +4980,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108336142",
@@ -5187,64 +5008,7 @@
       "aiLevel": 2,
       "aiNote": "\"Experience in using AI tools for development (e.g., Codex, GitHub Copilot)\" listed as experience",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
-    },
-    {
-      "id": "outsideir35-Pj0aNnWZrN",
-      "url": "https://outsideir35.org.uk/jobs/technical-lead/Pj0aNnWZrN",
-      "source": "OutsideIR35",
-      "title": "Technical Lead",
-      "company": "DeepRec.ai",
-      "location": "United Kingdom",
-      "region": "remote-uk",
-      "mode": "Remote",
-      "modeNote": "\"Working remotely, this hands-on role\"",
-      "contract": "Contract",
-      "contractNote": "Outside IR35 board",
-      "salary": "£700/day",
-      "posted": "2026-11-05",
-      "stack": "TypeScript, Next.js, React, Python, Snowflake",
-      "kind": "Adjacent",
-      "via": "Agency",
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "notes": "Hands-on tech lead for a data platform/simulation product (Python simulation core + Next.js/React product); process mining/event simulation experience required.",
-      "foundVia": [
-        "outsideir35.org.uk",
-        "OutsideIR35 search"
-      ],
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
-    },
-    {
-      "id": "linkedin-4491912909",
-      "title": "Senior Full-Stack AI Developer",
-      "company": "Oscar",
-      "location": "United Kingdom (Scotland preferred)",
-      "region": "remote-uk",
-      "mode": "Remote",
-      "modeNote": "\"Remote within the UK, Scotland preferred\"",
-      "contract": "Permanent",
-      "contractNote": "",
-      "salary": "up to £60,000",
-      "posted": "2026-11-21",
-      "stack": "Angular, backend services/APIs, AWS Bedrock, AWS Lambda, PostgreSQL, LLM features",
-      "kind": "Adjacent",
-      "via": "Agency",
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "notes": "Recruiter (Oscar) for an unnamed hospitality-tech business; full-stack Angular plus LLM-powered features on AWS Bedrock. Fully remote within the UK, Scotland preferred base.",
-      "url": "https://uk.linkedin.com/jobs/view/senior-full-stack-ai-developer-at-oscar-4491912909",
-      "source": "LinkedIn",
-      "aiLevel": 3,
-      "aiNote": "\"Regular use of AI-assisted development tools within the everyday engineering workflow\"; \"AI-first team\"",
-      "foundVia": [
-        "Tavily"
-      ],
-      "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4483467006",
@@ -5276,7 +5040,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108347943",
@@ -5304,7 +5068,7 @@
         "Tavily"
       ],
       "firstSeen": "2026-11-23T08:57:59.680Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4493753357",
@@ -5366,7 +5130,7 @@
       "aiNote": "\"AI-first approach... agentic development\"; Claude Code as \"your default way of working\", reviewing and validating AI-generated output before merge",
       "claudeMention": "\"Our engineers use Claude Code daily\"",
       "firstSeen": "2026-11-23T13:54:41.305Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108370811",
@@ -5394,7 +5158,7 @@
       "aiLevel": 3,
       "aiNote": "Champion responsible AI adoption: \"promote approved AI tools and responsible usage patterns\", AI/developer productivity tooling, LLM APIs and agents",
       "firstSeen": "2026-11-23T13:54:41.305Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "outsideir35-58X7Qd9p5S",
@@ -5423,7 +5187,7 @@
       "aiNote": "\"Drive the adoption of AI tools and coding agents across the development lifecycle\"; practical Claude Code/Codex/Cursor experience required",
       "claudeMention": "\"Practical experience using Claude Code, Codex, and/or Cursor in real development environments\"",
       "firstSeen": "2026-11-23T13:54:41.305Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4491604495",
@@ -5452,7 +5216,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-24T09:00:48.354Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "reed-57603978",
@@ -5480,7 +5244,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-24T09:00:48.354Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108374885",
@@ -5508,7 +5272,7 @@
       "aiLevel": 0,
       "aiNote": "Mentions LLMs/prompt engineering only as product skills to stand out, not AI coding tools",
       "firstSeen": "2026-11-24T09:00:48.354Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4492609292",
@@ -5649,7 +5413,7 @@
       "aiLevel": 0,
       "aiNote": "No AI tooling for development mentioned; product work may \"explore opportunities for LLM integration, RAG, or vector databases\" (product side only).",
       "firstSeen": "2026-11-25T08:59:22.457Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4492682949",
@@ -5708,7 +5472,7 @@
       "aiNote": "Team \"focused on AI-native development\"; \"Utilize AI coding agents in daily development workflows\".",
       "claudeMention": "\"Hands-on experience with AI coding tools, including Claude Code, Codex, and Cursor\"",
       "firstSeen": "2026-11-26T08:50:54.242Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4495261951",
@@ -5797,7 +5561,7 @@
       "aiNote": "\"Adopted an AI-first, agentic development lifecycle\"; AI coding assistants are \"a core part of your day-to-day development\", reviewing AI-generated code.",
       "claudeMention": "\"using tools such as Claude Code to enhance the way we design, build and deliver software\"",
       "firstSeen": "2026-11-27T09:00:51.389Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "reed-57615153",
@@ -5826,7 +5590,7 @@
       "aiLevel": 2,
       "aiNote": "Business is \"exploring how AI can enhance both its products and engineering capabilities\"; role should \"identify opportunities to leverage AI\". No AI tools required.",
       "firstSeen": "2026-11-27T09:00:51.389Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4493836362",
@@ -5857,7 +5621,7 @@
       "aiLevel": 4,
       "aiNote": "\"AI-native. You use AI tools to multiply your productivity and ship faster.\"",
       "firstSeen": "2026-11-27T09:00:51.389Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4495274300",
@@ -5885,7 +5649,7 @@
         "LinkedIn search: Manchester"
       ],
       "firstSeen": "2026-11-27T09:00:51.389Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4493804854",
@@ -5942,7 +5706,7 @@
         "LinkedIn search: Manchester"
       ],
       "firstSeen": "2026-11-27T09:00:51.389Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4495596035",
@@ -5970,7 +5734,7 @@
         "LinkedIn search: remote UK"
       ],
       "firstSeen": "2026-11-27T09:00:51.389Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108392452",
@@ -5999,7 +5763,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-27T13:54:53.279Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4493894422",
@@ -6085,7 +5849,7 @@
       "aiLevel": 0,
       "aiNote": "Builds an AI product (ELI) and lists 'AI experience' as essential, but no AI coding tools are mentioned for the work.",
       "firstSeen": "2026-11-28T09:21:47.823Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "clearance": "None stated",
@@ -6114,7 +5878,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-28T09:21:47.823Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "clearance": "None stated",
@@ -6204,7 +5968,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-29T09:17:44.584Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "outsideir35-25Nwp61Mna",
@@ -6232,7 +5996,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-29T09:17:44.584Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4494520464",
@@ -6321,7 +6085,7 @@
       "aiLevel": 3,
       "aiNote": "Ideal candidate profile lists \"Spec and AI driven development\"",
       "firstSeen": "2026-11-30T14:07:42.671Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4496726277",
@@ -6350,7 +6114,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-12-01T14:00:04.537Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4496283816",
@@ -6379,7 +6143,7 @@
         "LinkedIn search: lead angular c#"
       ],
       "firstSeen": "2026-12-01T14:00:04.537Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "reed-57630455",
@@ -6407,7 +6171,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-12-02T09:03:46.888Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108403981",
@@ -6436,7 +6200,7 @@
       "aiNote": "Moving to an \"AI-native approach\" using AI coding assistants and agents across the lifecycle; review AI-generated output",
       "claudeMention": "\"experimenting with tools like Claude Code, Cursor or GitHub Copilot\"",
       "firstSeen": "2026-12-02T09:03:46.888Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "outsideir35-27XnR9tSkD",
@@ -6464,7 +6228,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-12-02T09:03:46.888Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4495176915",
@@ -6554,7 +6318,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-12-02T14:01:27.654Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "outsideir35-G7woISOTmt",
@@ -6582,7 +6346,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-12-02T14:01:27.654Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108413255",
@@ -6610,7 +6374,7 @@
       "aiLevel": 3,
       "aiNote": "Find ways to use \"LLMs, agentic framework and AI-Assisted SDLC practices\" to improve productivity; requires \"AI-assisted development tooling and Agentic frameworks\".",
       "firstSeen": "2026-12-03T08:56:08.665Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "totaljobs-108411244",
@@ -6639,7 +6403,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-12-03T08:56:08.665Z",
-      "lastChecked": "2026-12-04T08:52:27.859Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "reed-57645742",
@@ -6667,7 +6431,7 @@
         "Reed search"
       ],
       "firstSeen": "2026-12-03T13:55:25.825Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4495196443",
@@ -6695,7 +6459,7 @@
         "Tavily"
       ],
       "firstSeen": "2026-12-03T13:55:25.825Z",
-      "lastChecked": "2026-12-03T13:55:25.825Z"
+      "lastChecked": "2026-12-07T08:54:21.916Z"
     },
     {
       "id": "linkedin-4495400509",
@@ -6727,6 +6491,254 @@
     }
   ],
   "closed": [
+    {
+      "clearance": "None stated",
+      "clearanceNote": "Government experience required; doesn't mention clearance",
+      "company": "Opus Recruitment Solutions (client not named)",
+      "contract": "Contract",
+      "contractNote": "12 months, inside IR35",
+      "id": "reed-57422837",
+      "kind": "Frontend",
+      "location": "Greater Manchester (or Leeds, Newcastle)",
+      "mode": "Hybrid",
+      "modeNote": "once or twice a week onsite",
+      "notes": "Government experience required. Short listing text.",
+      "posted": "2026-10-05",
+      "region": "north-west",
+      "salary": "£430/day",
+      "source": "Reed",
+      "stack": "JavaScript, Node.js",
+      "title": "Frontend Developer (inside IR35)",
+      "url": "https://www.reed.co.uk/jobs/frontend-developer-inside-ir35-once-or-twice-a-week-onsite-in-manchester-leeds-or-newcastle/57422837",
+      "via": "Agency",
+      "foundVia": [
+        "Reed search",
+        "Reed search: remote",
+        "Reed search: fe-cheshire",
+        "Reed search: fe-liv2",
+        "Reed search: react-liv",
+        "Reed search: fe-manc",
+        "Reed search: fe-liv",
+        "Reed search: fe-lancs",
+        "Reed search: react-manc",
+        "Reed search: front-manc",
+        "Reed search: manchester frontend-developer",
+        "Reed search: liverpool frontend-developer",
+        "Reed search: preston frontend-developer",
+        "Reed search: warrington frontend-developer",
+        "Reed search: blackburn frontend-developer",
+        "Reed search: manchester front-end-developer",
+        "Reed search: liverpool front-end-developer",
+        "Reed search: preston front-end-developer",
+        "Reed search: warrington front-end-developer",
+        "Reed search: blackburn front-end-developer",
+        "Reed search: manchester react-developer",
+        "Reed search: liverpool react-developer",
+        "Reed search: preston react-developer",
+        "Reed search: warrington react-developer",
+        "Reed search: blackburn react-developer",
+        "Reed search: manchester angular-developer",
+        "Reed search: liverpool angular-developer",
+        "Reed search: preston angular-developer",
+        "Reed search: warrington angular-developer",
+        "Reed search: blackburn angular-developer",
+        "Reed search: liverpool vue-developer",
+        "Reed search: warrington vue-developer",
+        "Reed search: blackburn vue-developer",
+        "Reed search: manchester full-stack-developer",
+        "Reed search: liverpool full-stack-developer",
+        "Reed search: warrington full-stack-developer",
+        "Reed search: blackburn full-stack-developer",
+        "Reed search: manchester typescript-developer",
+        "Reed search: liverpool typescript-developer",
+        "Reed search: preston typescript-developer",
+        "Reed search: warrington typescript-developer",
+        "Reed search: blackburn typescript-developer",
+        "Reed search: manchester javascript-developer",
+        "Reed search: liverpool javascript-developer",
+        "Reed search: preston javascript-developer",
+        "Reed search: warrington javascript-developer",
+        "Reed search: blackburn javascript-developer",
+        "Reed search: manchester web-developer",
+        "Reed search: liverpool web-developer",
+        "Reed search: preston web-developer",
+        "Reed search: warrington web-developer",
+        "Reed search: blackburn web-developer",
+        "Reed search: liverpool ui-developer",
+        "Reed search: manchester vue-developer",
+        "Reed search: preston vue-developer"
+      ],
+      "aiLevel": 0,
+      "aiNote": "",
+      "firstSeen": "2026-10-30T13:10:52Z",
+      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "closedAt": "2026-12-07T08:54:21.916Z",
+      "closedReason": "HTTP 404"
+    },
+    {
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "company": "Tenth Revolution Group (client: a retail company)",
+      "contract": "Contract",
+      "contractNote": "6 months, outside IR35",
+      "id": "reed-57486774",
+      "kind": "Adjacent",
+      "location": "Remote (UK)",
+      "mode": "Remote",
+      "modeNote": "\"6 month contract, fully remote\"",
+      "notes": "Senior full-stack role on an ecommerce order fulfilment team.",
+      "posted": "2026-10-23",
+      "region": "remote-uk",
+      "salary": "Up to £350/day",
+      "source": "Reed",
+      "stack": "React, TypeScript, C#, .NET, Azure",
+      "title": "Full Stack Developer (.NET React)",
+      "url": "https://www.reed.co.uk/jobs/full-stack-developer-net-react/57486774",
+      "via": "Agency",
+      "foundVia": [
+        "Reed search: remote",
+        "Reed search",
+        "Reed search: fe-remote",
+        "Reed search: react-remote",
+        "Reed search: remote-react",
+        "Reed search: remote UK frontend-developer",
+        "Reed search: remote UK react-developer",
+        "Reed search: remote UK angular-developer",
+        "Reed search: remote UK full-stack-developer",
+        "Reed search: remote UK ui-developer",
+        "Reed search: remote UK node-developer",
+        "Reed search: remote UK front-end-developer",
+        "Reed search: remote UK typescript-developer"
+      ],
+      "aiLevel": 4,
+      "aiNote": "Engineering function \"uses agentic AI tools throughout its development process\"",
+      "firstSeen": "2026-10-31T14:11:13.843Z",
+      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "closedAt": "2026-12-07T08:54:21.916Z",
+      "closedReason": "HTTP 404"
+    },
+    {
+      "id": "linkedin-4486970104",
+      "source": "LinkedIn",
+      "url": "https://uk.linkedin.com/jobs/view/job-4486970104",
+      "posted": "2026-11-06",
+      "foundVia": [
+        "LinkedIn search Manchester fullstack"
+      ],
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "contractNote": "listed full-time",
+      "modeNote": "",
+      "notes": "Senior vice president full-stack seat in Manchester. Distinct from the BNY vice president and senior specialist listings. Office pattern not stated.",
+      "aiLevel": 0,
+      "aiNote": "",
+      "title": "Full-Stack Engineer",
+      "company": "Archer (for BNY)",
+      "via": "Agency",
+      "location": "Manchester",
+      "region": "north-west",
+      "mode": "Not stated",
+      "contract": "Not stated",
+      "salary": "Not stated",
+      "stack": "Java, Spring, JavaScript, TypeScript, Angular",
+      "kind": "Adjacent",
+      "firstSeen": "2026-11-07T11:36:39.956Z",
+      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "closedAt": "2026-12-07T08:54:21.916Z",
+      "closedReason": "page says \"No longer accepting applications\""
+    },
+    {
+      "id": "totaljobs-108325624",
+      "title": "Full Stack Engineer – React & Java",
+      "company": "Computer Futures (client: \"leading global digital organisation\", not named)",
+      "location": "Manchester",
+      "region": "north-west",
+      "mode": "Hybrid",
+      "modeNote": "\"hybrid, 2 days per week onsite\"; must live commutably near Manchester",
+      "contract": "Contract",
+      "contractNote": "Temporary contract",
+      "salary": "Up to £557/day",
+      "posted": "2026-11-16",
+      "stack": "Java, Spring Boot, React, TypeScript, JavaScript, Next.js (relevant)",
+      "kind": "Adjacent",
+      "via": "Agency",
+      "source": "Totaljobs",
+      "url": "https://www.totaljobs.com/job/full-stack-engineer-react-java/computer-futures-job108325624",
+      "notes": "Reposted: an earlier LinkedIn listing of this role closed on 5 Nov. Greenfield product build; Java/Spring Boot is non-negotiable.",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "foundVia": [
+        "CWJobs search",
+        "Totaljobs search"
+      ],
+      "aiLevel": 0,
+      "aiNote": "",
+      "firstSeen": "2026-11-16T09:18:42.899Z",
+      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "closedAt": "2026-12-07T08:54:21.916Z",
+      "closedReason": "HTTP 410"
+    },
+    {
+      "id": "outsideir35-Pj0aNnWZrN",
+      "url": "https://outsideir35.org.uk/jobs/technical-lead/Pj0aNnWZrN",
+      "source": "OutsideIR35",
+      "title": "Technical Lead",
+      "company": "DeepRec.ai",
+      "location": "United Kingdom",
+      "region": "remote-uk",
+      "mode": "Remote",
+      "modeNote": "\"Working remotely, this hands-on role\"",
+      "contract": "Contract",
+      "contractNote": "Outside IR35 board",
+      "salary": "£700/day",
+      "posted": "2026-11-05",
+      "stack": "TypeScript, Next.js, React, Python, Snowflake",
+      "kind": "Adjacent",
+      "via": "Agency",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "notes": "Hands-on tech lead for a data platform/simulation product (Python simulation core + Next.js/React product); process mining/event simulation experience required.",
+      "foundVia": [
+        "outsideir35.org.uk",
+        "OutsideIR35 search"
+      ],
+      "aiLevel": 0,
+      "aiNote": "",
+      "firstSeen": "2026-11-22T09:19:57.091Z",
+      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "closedAt": "2026-12-07T08:54:21.916Z",
+      "closedReason": "page says \"no longer accepting applications\""
+    },
+    {
+      "id": "linkedin-4491912909",
+      "title": "Senior Full-Stack AI Developer",
+      "company": "Oscar",
+      "location": "United Kingdom (Scotland preferred)",
+      "region": "remote-uk",
+      "mode": "Remote",
+      "modeNote": "\"Remote within the UK, Scotland preferred\"",
+      "contract": "Permanent",
+      "contractNote": "",
+      "salary": "up to £60,000",
+      "posted": "2026-11-21",
+      "stack": "Angular, backend services/APIs, AWS Bedrock, AWS Lambda, PostgreSQL, LLM features",
+      "kind": "Adjacent",
+      "via": "Agency",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "notes": "Recruiter (Oscar) for an unnamed hospitality-tech business; full-stack Angular plus LLM-powered features on AWS Bedrock. Fully remote within the UK, Scotland preferred base.",
+      "url": "https://uk.linkedin.com/jobs/view/senior-full-stack-ai-developer-at-oscar-4491912909",
+      "source": "LinkedIn",
+      "aiLevel": 3,
+      "aiNote": "\"Regular use of AI-assisted development tools within the everyday engineering workflow\"; \"AI-first team\"",
+      "foundVia": [
+        "Tavily"
+      ],
+      "firstSeen": "2026-11-22T09:19:57.091Z",
+      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "closedAt": "2026-12-07T08:54:21.916Z",
+      "closedReason": "page says \"No longer accepting applications\""
+    },
     {
       "id": "linkedin-4497516438",
       "source": "LinkedIn",
@@ -17767,264 +17779,6 @@
       "aiNote": "",
       "firstSeen": "2026-11-06T12:26:13.983Z",
       "closedAt": "2026-11-07T11:36:39.956Z",
-      "closedReason": "page says \"No longer accepting applications\""
-    },
-    {
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "company": "Jobgether (for an unnamed partner company)",
-      "contract": "Not stated",
-      "contractNote": "listed full-time",
-      "id": "linkedin-4484831106",
-      "kind": "Frontend",
-      "location": "United Kingdom",
-      "mode": "Remote",
-      "modeNote": "\"Remote-first environment\", globally distributed team",
-      "notes": "Brokerage/trading API products (dashboards, cash management). Salary described only as competitive, plus stock options.",
-      "posted": "2026-10-30",
-      "region": "remote-uk",
-      "salary": "Not stated",
-      "source": "LinkedIn",
-      "stack": "TypeScript, React, iOS/Android mobile, Go/C++/Rust, HTML, CSS, Tailwind, REST, WebSockets, SQL, GCP",
-      "title": "Senior Frontend Engineer – Acquisition",
-      "url": "https://uk.linkedin.com/jobs/view/4484831106",
-      "via": "Platform",
-      "foundVia": [
-        "LinkedIn search: Preston"
-      ],
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-10-31T07:07:14.561Z",
-      "closedAt": "2026-11-06T20:31:50.510Z",
-      "closedReason": "page says \"No longer accepting applications\""
-    },
-    {
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "notes": "Mostly Node work on a new operations platform: test coverage, data model refactoring and remediation; frontend is Angular (React/Vue fine). Two hires.",
-      "id": "linkedin-4484366320",
-      "title": "Senior Full Stack Engineer - Angular/Node/GCP",
-      "company": "Wave Works (for an unnamed client)",
-      "via": "Agency",
-      "location": "United Kingdom (remote)",
-      "region": "remote-uk",
-      "mode": "Remote",
-      "modeNote": "\"Remote\"; LinkedIn location England, United Kingdom",
-      "contract": "Contract",
-      "contractNote": "immediate start; length not stated",
-      "salary": "£600/day (umbrella)",
-      "posted": "2026-11-02",
-      "stack": "Node.js, TypeScript, Angular, GCP (Firebase, Firestore)",
-      "kind": "Adjacent",
-      "source": "LinkedIn",
-      "url": "https://uk.linkedin.com/jobs/view/senior-full-stack-engineer-angular-node-gcp-at-wave-works-4484366320",
-      "foundVia": [
-        "Tavily"
-      ],
-      "aiLevel": 4,
-      "aiNote": "Team \"uses Claude Code heavily across the build, including for UI work\"; you should be keen to work this way.",
-      "claudeMention": "\"The team uses Claude Code heavily across the build, including for UI work\"",
-      "firstSeen": "2026-11-03T14:26:21.576Z",
-      "closedAt": "2026-11-06T18:34:04.365Z",
-      "closedReason": "page says \"No longer accepting applications\""
-    },
-    {
-      "id": "linkedin-4485476037",
-      "title": "Senior Full-Stack Developer",
-      "company": "RedRock Resourcing (for a large retail business)",
-      "via": "Agency",
-      "location": "United Kingdom (remote)",
-      "region": "remote-uk",
-      "mode": "Remote",
-      "modeNote": "\"Fully remote working\"",
-      "contract": "Not stated",
-      "contractNote": "listed full-time",
-      "salary": "Competitive (not stated)",
-      "posted": "2026-11-02",
-      "stack": "C#/.NET, React, TypeScript, Next.js, SQL Server, Azure, Docker, Kubernetes, GraphQL",
-      "kind": "Adjacent",
-      "source": "LinkedIn",
-      "url": "https://uk.linkedin.com/jobs/view/senior-full-stack-developer-at-redrock-resourcing-4485476037",
-      "notes": "Several senior full-stack hires for an in-house retail engineering team; staff discount mentioned.",
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "foundVia": [
-        "LinkedIn search: Manchester",
-        "LinkedIn search: remote UK",
-        "LinkedIn search: Liverpool"
-      ],
-      "aiLevel": 0,
-      "aiNote": "No mention of AI use",
-      "firstSeen": "2026-11-02T10:31:51.956Z",
-      "closedAt": "2026-11-06T16:48:39.619Z",
-      "closedReason": "page says \"No longer accepting applications\""
-    },
-    {
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "company": "Formula. (client not named)",
-      "contract": "Contract",
-      "contractNote": "3 months initial, outside IR35",
-      "id": "linkedin-4476771253",
-      "kind": "Frontend",
-      "location": "Manchester",
-      "mode": "Hybrid",
-      "modeNote": "1–2 days a week in office",
-      "notes": "Marketing site work, CRO and A/B tests.",
-      "posted": "2026-10-07",
-      "region": "north-west",
-      "salary": "Up to £450/day",
-      "source": "LinkedIn",
-      "stack": "Next.js, TypeScript, Tailwind, Contentful",
-      "title": "Senior Frontend Developer",
-      "url": "https://uk.linkedin.com/jobs/view/senior-frontend-developer-at-formula-4476771253",
-      "via": "Agency",
-      "foundVia": [
-        "Tavily"
-      ],
-      "aiLevel": 3,
-      "aiNote": "Requires \"using AI tooling such as Claude Code in your day-to-day workflow\"",
-      "claudeMention": "Using AI tooling such as Claude Code in your day-to-day workflow",
-      "firstSeen": "2026-10-30T13:10:52Z",
-      "closedAt": "2026-11-06T16:48:39.619Z",
-      "closedReason": "page says \"No longer accepting applications\""
-    },
-    {
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "company": "Corriculo Ltd (for an unnamed client)",
-      "contract": "Permanent",
-      "contractNote": "Permanent, full-time",
-      "id": "reed-57527679",
-      "kind": "Frontend",
-      "location": "Remote (UK); Reed lists Manchester, Totaljobs lists Bristol",
-      "mode": "Remote",
-      "modeNote": "remote-first business with a fully remote UK workforce",
-      "notes": "Financial-sector product business; React or Angular with strong TypeScript; Kubernetes/AWS/Terraform a bonus. Also listed on Totaljobs/CWJobs (totaljobs-108282713).",
-      "posted": "2026-11-04",
-      "region": "remote-uk",
-      "salary": "£65,000–£75,000",
-      "source": "Reed",
-      "stack": "React or Angular, TypeScript (Kubernetes, AWS, Terraform a bonus)",
-      "title": "Senior Front End Software Developer, React, TypeScript, Remote",
-      "url": "https://www.reed.co.uk/jobs/senior-front-end-software-developer-react-typescript-remote-cor7738/57527679",
-      "via": "Agency",
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-11-04T14:24:16.847Z",
-      "foundVia": [
-        "Reed search",
-        "Totaljobs search",
-        "CWJobs search",
-        "Tavily",
-        "Reed search: fe-cheshire",
-        "Reed search: ang-liv",
-        "Reed search: fe-remote",
-        "Reed search: react-remote",
-        "Reed search: fe-liv2",
-        "Reed search: front-manc",
-        "Reed search: ang-manc",
-        "Reed search: react-liv",
-        "Reed search: react-manc",
-        "Reed search: fe-manc",
-        "Reed search: fe-liv",
-        "Reed search: frontend-remote2",
-        "Reed search: vue-remote",
-        "Reed search: fe-lancs"
-      ],
-      "closedAt": "2026-11-06T12:26:13.983Z",
-      "closedReason": "HTTP 404"
-    },
-    {
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "company": "Computer Futures (client not named)",
-      "contract": "Contract",
-      "contractNote": "contract",
-      "id": "linkedin-4476375514",
-      "kind": "Adjacent",
-      "location": "Manchester",
-      "mode": "Hybrid",
-      "modeNote": "2 days a week onsite",
-      "notes": "Java is essential. Reposted on Totaljobs on 29 Oct.",
-      "posted": "2026-10-06",
-      "region": "north-west",
-      "salary": "£557/day",
-      "source": "LinkedIn",
-      "stack": "React, TypeScript, Java, Spring Boot",
-      "title": "Full Stack Engineer – React & Java",
-      "url": "https://uk.linkedin.com/jobs/view/full-stack-engineer-react-java-at-computer-futures-4476375514",
-      "via": "Agency",
-      "foundVia": [
-        "LinkedIn search: Manchester"
-      ],
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-10-30T13:10:52Z",
-      "closedAt": "2026-11-05T20:24:33.107Z",
-      "closedReason": "page says \"No longer accepting applications\""
-    },
-    {
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "notes": "Senior hands-on role at a digital agency.",
-      "via": "Agency",
-      "source": "LinkedIn",
-      "posted": "2026-10-26",
-      "url": "https://uk.linkedin.com/jobs/view/senior-web-developer-at-mirai-talent-4472726595",
-      "id": "linkedin-4472726595",
-      "title": "Senior Web Developer",
-      "company": "Mirai Talent",
-      "location": "Manchester Area",
-      "region": "north-west",
-      "mode": "Hybrid",
-      "modeNote": "\"Monday to Thursday in the office, Wednesday from home\"",
-      "contract": "Not stated",
-      "contractNote": "listed full-time",
-      "salary": "Not stated",
-      "stack": "WordPress, Next.js, React, PHP, JavaScript, SQL",
-      "kind": "Adjacent",
-      "foundVia": [
-        "LinkedIn search: Manchester",
-        "LinkedIn search: Warrington"
-      ],
-      "aiLevel": 3,
-      "aiNote": "Role helps shape \"how AI, automation and agentic workflows are rolled out across the agency\".",
-      "firstSeen": "2026-11-03T08:32:48.386Z",
-      "closedAt": "2026-11-05T16:28:25.844Z",
-      "closedReason": "page says \"No longer accepting applications\""
-    },
-    {
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "contractNote": "",
-      "modeNote": "\"Hybrid 50% home/office based\"",
-      "notes": "Digital Team. Closing date 18 November 2026. 28 days leave plus bank holidays, up to 14% matched pension, private medical.",
-      "id": "linkedin-4487272835",
-      "title": "Senior Front End Engineer",
-      "company": "Royal London",
-      "location": "Alderley Park (Manchester area)",
-      "region": "north-west",
-      "mode": "Hybrid",
-      "contract": "Permanent",
-      "salary": "Not stated",
-      "stack": "Angular, TypeScript, JavaScript, automated testing",
-      "kind": "Frontend",
-      "via": "Direct",
-      "source": "LinkedIn",
-      "posted": "2026-11-04",
-      "url": "https://uk.linkedin.com/jobs/view/senior-front-end-engineer-at-royal-london-4487272835",
-      "foundVia": [
-        "LinkedIn search: Liverpool",
-        "LinkedIn search: remote UK",
-        "LinkedIn search: Warrington",
-        "LinkedIn search: Manchester",
-        "LinkedIn search: Preston"
-      ],
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-11-04T16:23:57.803Z",
-      "closedAt": "2026-11-05T08:43:46.053Z",
       "closedReason": "page says \"No longer accepting applications\""
     }
   ]
