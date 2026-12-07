@@ -50,6 +50,8 @@ export const jobsFixture: JobsFile = {
       aiLevel: 4,
       aiNote: 'AI-first delivery using coding agents',
       claudeMention: 'Claude Code is used daily',
+      cvMatch: 88,
+      cvMatchNote: 'Angular, TypeScript, and RxJS match closely',
     }),
     job({
       id: 'cwjobs-react200',
@@ -71,6 +73,8 @@ export const jobsFixture: JobsFile = {
       firstSeen: '2026-11-18T10:00:00.000Z',
       aiLevel: 3,
       aiNote: 'Copilot encouraged for day-to-day coding',
+      cvMatch: 41,
+      cvMatchNote: 'Some React, with less overlap than the Angular roles',
     }),
     job({
       id: 'linkedin-vue300',
@@ -93,6 +97,8 @@ export const jobsFixture: JobsFile = {
       firstSeen: '2026-11-10T08:00:00.000Z',
       aiLevel: 5,
       aiNote: 'Agents do most of the implementation; humans review',
+      cvMatch: 96,
+      cvMatchNote: 'Vue and TypeScript product work is a strong fit',
     }),
     job({
       id: 'totaljobs-a11y400',
@@ -134,6 +140,8 @@ export const jobsFixture: JobsFile = {
       firstSeen: '2026-11-12T12:00:00.000Z',
       aiLevel: 1,
       aiNote: 'Client forbids generative AI in deliverables',
+      cvMatch: 0,
+      cvMatchNote: 'Design-systems work is a poor match',
     }),
     job({
       id: 'reed-fullstack600',
@@ -156,6 +164,8 @@ export const jobsFixture: JobsFile = {
       firstSeen: '2026-11-28T15:00:00.000Z',
       aiLevel: 2,
       aiNote: 'AI optional for boilerplate',
+      cvMatch: 72,
+      cvMatchNote: 'Angular matches; Node.js is only partial',
     }),
     job({
       id: 'totaljobs-preston700',

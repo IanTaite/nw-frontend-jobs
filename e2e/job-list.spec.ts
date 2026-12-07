@@ -23,7 +23,10 @@ async function resetToAll(jobList: JobListPage): Promise<void> {
 }
 
 test.describe('job list', () => {
-  test('shows the heading, title, last updated time, and summary counts', async ({ page, jobList }) => {
+  test('shows the heading, title, last updated time, and summary counts', async ({
+    page,
+    jobList,
+  }) => {
     await jobList.goto();
 
     await expect(page).toHaveTitle('Frontend Developer roles – North West England plus remote UK');
@@ -33,7 +36,9 @@ test.describe('job list', () => {
     await expect(page.getByRole('banner')).toContainText(
       'Roles based in North West England, plus fully remote roles open to UK residents.',
     );
-    await expect(page.getByRole('banner').getByRole('time')).toHaveText('30 Nov 2026, 12:00 (UK time)');
+    await expect(page.getByRole('banner').getByRole('time')).toHaveText(
+      '30 Nov 2026, 12:00 (UK time)',
+    );
 
     await expect(jobList.stat('Postings')).toHaveText(String(openJobCount));
     await expect(jobList.stat('New this refresh')).toHaveText('1');
@@ -63,16 +68,22 @@ test.describe('job list', () => {
     await expect(angular).toContainText('Harbour Digital · Direct employer');
     await expect(jobList.definition(angular, 'Region')).toHaveText('North West');
     await expect(jobList.definition(angular, 'Location')).toHaveText('Manchester');
-    await expect(jobList.definition(angular, 'Work mode')).toHaveText('Hybrid (3 days in the office)');
+    await expect(jobList.definition(angular, 'Work mode')).toHaveText(
+      'Hybrid (3 days in the office)',
+    );
     await expect(jobList.definition(angular, 'Contract')).toHaveText('Permanent');
     await expect(jobList.definition(angular, 'Clearance')).toContainText('SC');
-    await expect(jobList.definition(angular, 'Clearance')).toContainText('Must hold SC before start');
+    await expect(jobList.definition(angular, 'Clearance')).toContainText(
+      'Must hold SC before start',
+    );
     await expect(jobList.definition(angular, 'Salary')).toHaveText('£75,000');
     await expect(jobList.definition(angular, 'Posted')).toHaveText('20 Nov 2026');
     await expect(jobList.definition(angular, 'Stack')).toHaveText('Angular, TypeScript, RxJS');
     await expect(jobList.definition(angular, 'AI usage')).toContainText('AI-first');
     await expect(jobList.definition(angular, 'AI usage')).toContainText('AI usage level 4 of 5');
-    await expect(jobList.definition(angular, 'AI usage')).toContainText('AI-first delivery using coding agents');
+    await expect(jobList.definition(angular, 'AI usage')).toContainText(
+      'AI-first delivery using coding agents',
+    );
     await expect(jobList.definition(angular, 'AI usage')).toContainText(
       'posting mentions Claude: Claude Code is used daily',
     );
@@ -122,9 +133,9 @@ test.describe('job list', () => {
     await expect(angular.getByRole('heading', { level: 3 })).toContainText('New');
     await expect(angular).toContainText('first seen 20 Nov 2026, 09:00 UK time');
 
-    await expect(jobList.card('Vue Frontend Developer').getByRole('heading', { level: 3 })).not.toContainText(
-      'New',
-    );
+    await expect(
+      jobList.card('Vue Frontend Developer').getByRole('heading', { level: 3 }),
+    ).not.toContainText('New');
   });
 
   test('points posting links at the source and opens them in a new tab', async ({ jobList }) => {
@@ -133,7 +144,10 @@ test.describe('job list', () => {
     const link = jobList
       .card('Senior Angular Developer')
       .getByRole('link', { name: /View on Reed posting for Senior Angular Developer/ });
-    await expect(link).toHaveAttribute('href', 'https://www.reed.co.uk/jobs/senior-angular-developer/100');
+    await expect(link).toHaveAttribute(
+      'href',
+      'https://www.reed.co.uk/jobs/senior-angular-developer/100',
+    );
     await expect(link).toHaveAttribute('target', '_blank');
     await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
     await expect(link).toContainText('opens in new tab');
@@ -148,7 +162,9 @@ test.describe('job list', () => {
     await expect(remote).toHaveAttribute('target', '_blank');
   });
 
-  test('filters by region, work mode, contract, clearance, role, and who posted', async ({ jobList }) => {
+  test('filters by region, work mode, contract, clearance, role, and who posted', async ({
+    jobList,
+  }) => {
     await jobList.goto();
 
     await test.step('region', async () => {
@@ -208,7 +224,9 @@ test.describe('job list', () => {
     });
   });
 
-  test('searches title, company, location, and stack, and shows an empty state', async ({ jobList }) => {
+  test('searches title, company, location, and stack, and shows an empty state', async ({
+    jobList,
+  }) => {
     await jobList.goto();
 
     await jobList.search.fill('Liverpool');
@@ -279,6 +297,87 @@ test.describe('job list', () => {
 
     await jobList.sort.selectOption({ label: 'Newest posted' });
     await expectJobs(jobList, newest);
+  });
+
+  test('shows CV match on each card and sorts best first and worst first', async ({
+    page,
+    jobList,
+  }) => {
+    await jobList.goto();
+
+    const angular = jobList.card('Senior Angular Developer');
+    const angularMatch = jobList.definition(angular, 'CV match');
+    await expect(angularMatch).toContainText('88%');
+    await expect(angularMatch).toContainText('Angular, TypeScript, and RxJS match closely');
+    await expect(angularMatch.locator('span').first()).toHaveAttribute(
+      'title',
+      'Angular, TypeScript, and RxJS match closely',
+    );
+
+    const remote = jobList.card('Vue Frontend Developer');
+    await expect(jobList.definition(remote, 'CV match')).toContainText('96%');
+    await expect(jobList.definition(remote, 'CV match')).toContainText(
+      'Vue and TypeScript product work is a strong fit',
+    );
+
+    const poor = jobList.card('Freelance UI Developer');
+    await expect(jobList.definition(poor, 'CV match')).toContainText('0%');
+    await expect(jobList.definition(poor, 'CV match')).toContainText(
+      'Design-systems work is a poor match',
+    );
+    await expect(jobList.definition(poor, 'CV match')).not.toContainText('Not scored');
+
+    await expect(
+      jobList.definition(jobList.card('Accessibility Specialist'), 'CV match'),
+    ).toHaveText('Not scored');
+    const preston = jobList.postings.getByRole('listitem').filter({
+      has: page.getByRole('heading', { level: 3, name: 'Frontend Developer', exact: true }),
+    });
+    await expect(jobList.definition(preston, 'CV match')).toHaveText('Not scored');
+
+    const bestFirst = [
+      'Vue Frontend Developer',
+      'Senior Angular Developer',
+      'Full-stack TypeScript Developer',
+      'React Engineer',
+      'Freelance UI Developer',
+      'Frontend Developer',
+      'Accessibility Specialist',
+    ];
+    const worstFirst = [
+      'Freelance UI Developer',
+      'React Engineer',
+      'Full-stack TypeScript Developer',
+      'Senior Angular Developer',
+      'Vue Frontend Developer',
+      'Frontend Developer',
+      'Accessibility Specialist',
+    ];
+
+    await jobList.sort.selectOption({ label: 'Best CV match' });
+    await expect(jobList.sort).toHaveValue('cv');
+    await expect(page).toHaveURL(/[?&]sort=cv(?:&|$)/);
+    await expectJobs(jobList, bestFirst);
+
+    await jobList.sort.selectOption({ label: 'Worst CV match' });
+    await expect(jobList.sort).toHaveValue('cv-asc');
+    await expect(page).toHaveURL(/[?&]sort=cv-asc(?:&|$)/);
+    await expectJobs(jobList, worstFirst);
+  });
+
+  test('restores a CV match sort from a shared link', async ({ jobList }) => {
+    await jobList.goto('/?sort=cv-asc');
+
+    await expect(jobList.sort).toHaveValue('cv-asc');
+    await expectJobs(jobList, [
+      'Freelance UI Developer',
+      'React Engineer',
+      'Full-stack TypeScript Developer',
+      'Senior Angular Developer',
+      'Vue Frontend Developer',
+      'Frontend Developer',
+      'Accessibility Specialist',
+    ]);
   });
 
   test('filters to new roles and to a minimum AI level', async ({ jobList }) => {
@@ -363,7 +462,10 @@ test.describe('job list', () => {
     const closedLink = closedAngular.getByRole('link', {
       name: /Reed posting for Closed Angular Role \(opens in new tab\)/,
     });
-    await expect(closedLink).toHaveAttribute('href', 'https://www.reed.co.uk/jobs/closed-angular-role/900');
+    await expect(closedLink).toHaveAttribute(
+      'href',
+      'https://www.reed.co.uk/jobs/closed-angular-role/900',
+    );
     await expect(closedLink).toHaveAttribute('target', '_blank');
 
     await expect(closedReact).toContainText('Gone Ltd');

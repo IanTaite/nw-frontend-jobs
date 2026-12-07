@@ -27,6 +27,13 @@ export interface Job {
   aiNote?: string;
   /** Quote of where the posting mentions Claude; absent when it doesn't. */
   claudeMention?: string;
+  /**
+   * Subjective percentage of how well the site owner's CV matches this job.
+   * 0 = very poor, 100 = very good. Omitted when the role has not been scored.
+   */
+  cvMatch?: number;
+  /** Short explanation of `cvMatch`. Omitted when there is no score, or no note. */
+  cvMatchNote?: string;
 }
 export type Region = 'north-west' | 'remote-uk';
 export const REGION_LABEL: Record<Region, string> = {
@@ -58,6 +65,23 @@ export interface JobsFile {
   jobs: Job[];
   closed?: Job[];
 }
+/**
+ * Order two jobs by CV match. `'desc'` is best first; `'asc'` is worst first.
+ * A job with no finite score sorts after every scored job in both directions.
+ * Equal scores (including both unscored) return 0 so the caller can tie-break.
+ */
+export function compareCvMatch(a: Job, b: Job, direction: 'asc' | 'desc'): number {
+  const score = (job: Job): number | undefined =>
+    typeof job.cvMatch === 'number' && Number.isFinite(job.cvMatch) ? job.cvMatch : undefined;
+  const av = score(a);
+  const bv = score(b);
+  if (av === undefined || bv === undefined) {
+    if (av === undefined && bv === undefined) return 0;
+    return av === undefined ? 1 : -1;
+  }
+  return direction === 'asc' ? av - bv : bv - av;
+}
+
 /** Annual equivalent for sorting; day rates × 220 working days. -1 when no figure is given. */
 export function salaryValue(s: string): number {
   const m = s.replace(/,/g, '').match(/£(\d+)/);
