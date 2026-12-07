@@ -244,6 +244,16 @@ const withAi = (c, prev) => (c.aiLevel === undefined && prev?.aiLevel !== undefi
   ? { ...c, aiLevel: prev.aiLevel, aiNote: prev.aiNote ?? '', ...(c.claudeMention === undefined && prev.claudeMention !== undefined ? { claudeMention: prev.claudeMention } : {}) }
   : c;
 
+// cvMatch / cvMatchNote: subjective CV fit (0-100), written separately from search candidates.
+// A candidate that omits either field keeps the earlier value, so a refresh does not wipe a score.
+const withCv = (c, prev) => {
+  if (!prev) return c;
+  const next = { ...c };
+  if (c.cvMatch === undefined && prev.cvMatch !== undefined) next.cvMatch = prev.cvMatch;
+  if (c.cvMatchNote === undefined && prev.cvMatchNote !== undefined) next.cvMatchNote = prev.cvMatchNote;
+  return next;
+};
+
 // 1. Merge candidates by id.
 const byId = new Map(data.jobs.map(j => [j.id, j]));
 const closedById = new Map(data.closed.map(j => [j.id, j]));
@@ -258,11 +268,11 @@ if (candFile) {
     const known = byId.get(c.id);
     const wasClosed = closedById.get(c.id);
     if (known) {
-      const next = { ...withAi(withFoundVia(withRegion(strip(c), known), known), known), firstSeen: known.firstSeen }; // never overwrite firstSeen
+      const next = { ...withCv(withAi(withFoundVia(withRegion(strip(c), known), known), known), known), firstSeen: known.firstSeen }; // never overwrite firstSeen
       if (known.lastChecked) next.lastChecked = known.lastChecked; else delete next.lastChecked;
       byId.set(c.id, next);
     } else if (wasClosed) {
-      const next = { ...withAi(withFoundVia(withRegion(strip(c), wasClosed), wasClosed), wasClosed), firstSeen: wasClosed.firstSeen };
+      const next = { ...withCv(withAi(withFoundVia(withRegion(strip(c), wasClosed), wasClosed), wasClosed), wasClosed), firstSeen: wasClosed.firstSeen };
       if (wasClosed.lastChecked) next.lastChecked = wasClosed.lastChecked; else delete next.lastChecked;
       byId.set(c.id, next);
       closedById.delete(c.id); reopened.push(c.id);

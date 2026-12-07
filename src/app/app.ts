@@ -9,13 +9,13 @@ import {
 } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { DatePipe } from '@angular/common';
-import { AI_LABEL, Job, JobsFile, REGION_LABEL, Region, salaryValue } from './jobs';
+import { AI_LABEL, Job, JobsFile, REGION_LABEL, Region, compareCvMatch, salaryValue } from './jobs';
 import { QueryParam, flagParam, stringParam, syncQueryParams } from './query-params';
 import { ThemeToggle } from './theme-toggle';
 import { UpdateBanner } from './update-banner';
 import { frameworkClass, highlightStack } from './stack-highlight';
 
-const SORTS = ['newest', 'discovered', 'salary', 'company', 'ai'] as const;
+const SORTS = ['newest', 'discovered', 'salary', 'company', 'ai', 'cv', 'cv-asc'] as const;
 type Sort = (typeof SORTS)[number];
 /** Pause after the last keystroke before the search is applied. */
 const SEARCH_DEBOUNCE_MS = 300;
@@ -88,17 +88,25 @@ export class App {
             .includes(q)),
     );
     const s = this.sort();
-    return [...r].sort((a, b) =>
-      s === 'discovered'
-        ? b.firstSeen.localeCompare(a.firstSeen) || b.posted.localeCompare(a.posted)
-        : s === 'salary'
-          ? salaryValue(b.salary) - salaryValue(a.salary)
-          : s === 'company'
-            ? a.company.localeCompare(b.company)
-            : s === 'ai'
-              ? (b.aiLevel ?? 0) - (a.aiLevel ?? 0) || b.posted.localeCompare(a.posted)
-              : b.posted.localeCompare(a.posted),
-    );
+    const byPosted = (a: Job, b: Job) => b.posted.localeCompare(a.posted);
+    return [...r].sort((a, b) => {
+      switch (s) {
+        case 'discovered':
+          return b.firstSeen.localeCompare(a.firstSeen) || byPosted(a, b);
+        case 'salary':
+          return salaryValue(b.salary) - salaryValue(a.salary);
+        case 'company':
+          return a.company.localeCompare(b.company);
+        case 'ai':
+          return (b.aiLevel ?? 0) - (a.aiLevel ?? 0) || byPosted(a, b);
+        case 'cv':
+          return compareCvMatch(a, b, 'desc') || byPosted(a, b);
+        case 'cv-asc':
+          return compareCvMatch(a, b, 'asc') || byPosted(a, b);
+        default:
+          return byPosted(a, b);
+      }
+    });
   });
 
   protected readonly counts = computed(() => {
@@ -205,6 +213,14 @@ export class App {
   protected readonly aiDots = [1, 2, 3, 4, 5];
   protected aiLabel(l?: number) {
     return AI_LABEL[l ?? 0] ?? AI_LABEL[0];
+  }
+  /** Poor scores stay warm, mid scores neutral, strong scores green. Tokens already meet contrast. */
+  protected cvMatchClass(score: number): string {
+    if (score >= 80) return 'bg-new-bg text-new-fg';
+    if (score >= 60) return 'bg-accent-soft text-accent';
+    if (score >= 40) return 'bg-canvas text-ink-soft';
+    if (score >= 20) return 'bg-warn-bg text-warn-fg';
+    return 'bg-danger-bg text-danger-fg';
   }
   protected withNote(v: string, n: string) {
     return n ? `${v} (${n})` : v;

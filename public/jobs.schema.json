@@ -249,6 +249,16 @@
         "claudeMention": {
           "type": "string",
           "description": "Short quote or close paraphrase of where the posting mentions Claude (Claude, Claude Code, Claude API/Opus/Sonnet). Omitted when the posting doesn't mention Claude"
+        },
+        "cvMatch": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Subjective percentage of how well the site owner's CV matches this job: 0 very poor, 100 very good. Optional. Omitted when the role has not been scored."
+        },
+        "cvMatchNote": {
+          "type": "string",
+          "description": "Short explanation of the cvMatch score. Optional. Omitted when there is no score, or when a score has no note."
         }
       }
     }
