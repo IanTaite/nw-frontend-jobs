@@ -1,6 +1,6 @@
 {
   "$schema": "./jobs.schema.json",
-  "updatedAt": "2026-12-07T13:56:10.222Z",
+  "updatedAt": "2026-12-08T09:01:21.240Z",
   "region": "North West England plus remote UK",
   "sources": {
     "searched": [
@@ -18,10 +18,10 @@
       "Technojobs"
     ],
     "counts": {
-      "LinkedIn": 132,
-      "Totaljobs": 35,
+      "LinkedIn": 131,
+      "Totaljobs": 36,
       "Reed": 19,
-      "OutsideIR35": 14,
+      "OutsideIR35": 15,
       "WeAreDevelopers": 1,
       "OpenTrain": 1
     },
@@ -29,10 +29,10 @@
     "notes": "21 Nov 2026 20:25 GMT refresh (first published update since 18 Nov 14:25 GMT; 19–21 Nov scheduled runs were interrupted before publish). Reed, Totaljobs/CWJobs, OutsideIR35 and Tavily searched in parallel; LinkedIn searched one page at a time 3–5 s apart (45 search pages, 11 HTTP 429 after a 20 s retry, meaning rate-limited, then that page was given up). Paging used the last published refresh (18 Nov 13:57Z) as the age cutoff, because this file's updatedAt had been stamped by PR 11 at 20:17Z without a data refresh. Verify used the default 20-hour window and 15-minute LinkedIn budget (no --full). SThree Manchester Frontend Developer (linkedin-4491942236) was not added: the advert says it does not represent a live vacancy."
   },
   "newSinceLastRun": [
-    "reed-57655995",
-    "totaljobs-108433727",
-    "linkedin-4496728457",
-    "linkedin-4492634625"
+    "outsideir35-iACefl8oHo",
+    "outsideir35-iFfksGibrb",
+    "totaljobs-108437377",
+    "totaljobs-108437376"
   ],
   "jobs": [
     {
@@ -496,7 +496,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-01T09:04:32.000Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 35,
       "cvMatchNote": "React contract with clearance requirement; thin posting, no Angular"
     },
@@ -820,7 +820,7 @@
       "aiLevel": 0,
       "aiNote": "Builds GenAI/LLM products (RAG, agents) but says nothing about using AI tools to code.",
       "firstSeen": "2026-11-03T14:26:21.576Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 22,
       "cvMatchNote": "GenAI/Python consulting with clearance eligibility; little overlap"
     },
@@ -894,7 +894,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-04T16:23:57.803Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 90,
       "cvMatchNote": "Senior Angular/TypeScript frontend; direct match"
     },
@@ -1340,7 +1340,7 @@
       "aiLevel": 2,
       "aiNote": "Interest in AI-assisted software development practices",
       "firstSeen": "2026-11-06T10:25:24.531Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 22,
       "cvMatchNote": "PHP/Laravel with React; little overlap"
     },
@@ -1379,7 +1379,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T12:26:13.983Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 52,
       "cvMatchNote": "Senior TS/React/Node/AWS event-driven contract; seniority fits, stack is React/AWS-heavy"
     },
@@ -1481,7 +1481,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T12:26:13.983Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 55,
       "cvMatchNote": "Senior Next.js/React/TypeScript frontend; seniority and TS fit, React not Angular"
     },
@@ -1664,7 +1664,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T18:34:04.365Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 42,
       "cvMatchNote": "Principal TypeScript/Node/React on AWS MACH; principal seniority above his lead step, stack off"
     },
@@ -1699,7 +1699,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T18:34:04.365Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 40,
       "cvMatchNote": "Principal retail re-architecture, TS/Node/AWS microservices; limited fit"
     },
@@ -1941,7 +1941,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T20:31:50.510Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 35,
       "cvMatchNote": "Java Spring Boot with TypeScript/React; Java-led"
     },
@@ -1975,7 +1975,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-06T20:31:50.510Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 88,
       "cvMatchNote": "Technical Lead, Angular/TypeScript in an Nx monorepo; matches lead step-up and NX experience (Java/AEM minor)"
     },
@@ -2015,45 +2015,9 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 82,
       "cvMatchNote": "C#/.NET/Azure/SQL with TypeScript, Node and React; strong stack fit"
-    },
-    {
-      "id": "linkedin-4488186318",
-      "source": "LinkedIn",
-      "url": "https://uk.linkedin.com/jobs/view/job-4488186318",
-      "posted": "2026-11-06",
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "contractNote": "listed full-time",
-      "modeNote": "Hybrid 50% home/office",
-      "notes": "Leads the design system from Alderley Park. Distinct from the existing Royal London senior front-end listing.",
-      "title": "Lead Front End Developer",
-      "company": "Royal London",
-      "via": "Direct",
-      "location": "Alderley Edge, Cheshire",
-      "region": "north-west",
-      "mode": "Hybrid",
-      "contract": "Not stated",
-      "salary": "Not stated",
-      "stack": "JavaScript, UI frameworks, Angular integration",
-      "kind": "Frontend",
-      "foundVia": [
-        "LinkedIn search Manchester frontend",
-        "LinkedIn search Liverpool frontend 24h",
-        "LinkedIn search Manchester angular 24h",
-        "LinkedIn search Warrington 24h",
-        "LinkedIn search Manchester frontend 24h",
-        "LinkedIn search remote UK typescript 24h",
-        "Tavily"
-      ],
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
-      "cvMatch": 75,
-      "cvMatchNote": "Lead front end on a design system with Angular integration; lead fit, framework detail thin (scored from summary only; LinkedIn returned 429 twice)"
     },
     {
       "id": "linkedin-4486232890",
@@ -2098,7 +2062,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 18,
       "cvMatchNote": "GenAI Python/React with SC eligibility; poor fit"
     },
@@ -2132,7 +2096,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 70,
       "cvMatchNote": "React, Angular or Blazor full-stack fixed-term; Angular fits (scored from summary only; LinkedIn returned 429 twice)"
     },
@@ -2163,7 +2127,7 @@
       "stack": "TypeScript, React, HTML, CSS, Python",
       "kind": "Adjacent",
       "firstSeen": "2026-11-07T11:36:39.956Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 40,
       "cvMatchNote": "TypeScript/React with Python threat-detection; limited fit"
     },
@@ -2203,7 +2167,7 @@
       "aiNote": "AI-first engineering; AI tooling is core to how they design, build and ship",
       "claudeMention": "every engineer is provisioned with Claude Code and Copilot from day one",
       "firstSeen": "2026-11-07T13:25:37.403Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 58,
       "cvMatchNote": "Java Spring Boot with Angular/TypeScript; Angular fits, Java backend doesn't"
     },
@@ -2235,7 +2199,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T13:25:37.403Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 48,
       "cvMatchNote": "TypeScript/React/Go observability frontend; strong TS, no Go"
     },
@@ -2267,7 +2231,7 @@
       "stack": "React, Next.js, TypeScript, Python or Java",
       "kind": "Adjacent",
       "firstSeen": "2026-11-07T13:25:37.403Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 15,
       "cvMatchNote": "DV clearance, onsite defence principal, React/Python/Java; poor fit"
     },
@@ -2297,7 +2261,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-07T13:25:37.403Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 78,
       "cvMatchNote": "C#/.NET, React/TypeScript, Azure, SQL Server senior full stack; strong fit (React Native a gap)"
     },
@@ -2330,7 +2294,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-08T11:26:25.374Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 78,
       "cvMatchNote": "Senior .NET/C#/React in a small team; strong .NET fit, React not Angular"
     },
@@ -2360,7 +2324,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-08T11:26:25.374Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 40,
       "cvMatchNote": "React/TypeScript AI-training task writing; unusual contract fit"
     },
@@ -2423,7 +2387,7 @@
         "LinkedIn search: Preston"
       ],
       "firstSeen": "2026-11-09T09:20:01.497Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 72,
       "cvMatchNote": "VP-level hands-on .NET/C#/SQL/DevOps lead; backend fit, frontend unnamed and level high"
     },
@@ -2658,7 +2622,7 @@
       "aiNote": "\"Leverage AI-powered development tools to improve productivity\"; wants practical experience with AI-assisted tools and an \"AI-Driven Development Mindset\".",
       "claudeMention": "\"AI-assisted development tools such as Claude, GitHub Copilot, or similar platforms\"",
       "firstSeen": "2026-11-10T14:19:55.364Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 78,
       "cvMatchNote": "C#/.NET/Azure/SQL Server with React/AngularJS; strong Microsoft-stack fit, mentoring"
     },
@@ -2690,7 +2654,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-10T14:19:55.364Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 42,
       "cvMatchNote": "React/Next.js/Node/AWS real-time dashboards; React-led"
     },
@@ -2727,7 +2691,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-11T09:25:31.756Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 55,
       "cvMatchNote": "Senior React/Next.js frontend leading technical decisions; lead fits, React not Angular"
     },
@@ -2757,7 +2721,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-11T14:20:23.242Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 30,
       "cvMatchNote": "Java Spring Boot plus React; Java-heavy"
     },
@@ -2789,7 +2753,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-11T14:20:23.242Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 80,
       "cvMatchNote": "C#/.NET/Azure DevOps/SQL with React and Umbraco; strong fit (Umbraco at Aldermore)"
     },
@@ -2823,7 +2787,7 @@
       "aiLevel": 2,
       "aiNote": "Mentions \"supporting the adoption of emerging technologies, including AI-assisted engineering, where they create meaningful value\"",
       "firstSeen": "2026-11-11T14:20:23.242Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 50,
       "cvMatchNote": "Principal TS/React/Node front-end direction at retail; seniority high, stack React/Node"
     },
@@ -2855,7 +2819,7 @@
       "aiLevel": 2,
       "aiNote": "Lists \"experience with AI-assisted development tools and IDE integrations, such as GitHub Copilot\" among wanted experience.",
       "firstSeen": "2026-11-12T09:26:52.372Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 58,
       "cvMatchNote": "C#/ASP.NET MVC/Web API/SQL Server with Kendo/jQuery; backend fits, dated frontend"
     },
@@ -2886,7 +2850,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-12T09:26:52.372Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 50,
       "cvMatchNote": "Hands-on principal TS/React/Node/AWS lead; leadership fits, stack off"
     },
@@ -2916,7 +2880,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-12T09:26:52.372Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 20,
       "cvMatchNote": "SC-cleared secure-environment full stack with Python/Bash/Kubernetes; poor fit"
     },
@@ -2951,7 +2915,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-12T09:26:52.372Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 25,
       "cvMatchNote": "Bootstrap/WCAG/Power BI web developer in university; low seniority and stack fit"
     },
@@ -2985,7 +2949,7 @@
       "aiLevel": 3,
       "aiNote": "\"We actively encourage AI-assisted workflows\", e.g. GitHub Copilot to remove boilerplate and LLMs to bounce ideas around.",
       "firstSeen": "2026-11-12T09:26:52.372Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 55,
       "cvMatchNote": "Senior full stack React or Angular with Java/Kotlin/Kafka backend; Angular fits, Java doesn't"
     },
@@ -3016,7 +2980,7 @@
       "aiLevel": 4,
       "aiNote": "\"Heavy use of AI tooling is expected.\"",
       "firstSeen": "2026-11-12T09:26:52.372Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 40,
       "cvMatchNote": "TypeScript full stack on serverless AWS; senior voice but stack mismatch"
     },
@@ -3049,7 +3013,7 @@
       "aiNote": "Team \"uses AI throughout software development\": Claude Code, Codex, spec-driven development, parallel coding agents; AI-native skills listed.",
       "claudeMention": "\"The team uses AI throughout software development, including Claude Code, Codex, spec-driven development, parallel coding agents\"",
       "firstSeen": "2026-11-12T09:26:52.372Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 25,
       "cvMatchNote": "Python/JS/Vue staff role in legal AI; poor fit"
     },
@@ -3079,7 +3043,7 @@
         "Tavily"
       ],
       "firstSeen": "2026-11-12T09:26:52.372Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 15,
       "cvMatchNote": "CRO/A-B testing developer; niche tools, little overlap"
     },
@@ -3111,7 +3075,7 @@
         "LinkedIn search: Warrington"
       ],
       "firstSeen": "2026-11-12T09:26:52.372Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 85,
       "cvMatchNote": "C#/.NET and Angular product squad; direct stack fit, slightly junior (2-5 yrs)"
     },
@@ -3141,7 +3105,7 @@
       "aiLevel": 4,
       "aiNote": "The job is to \"review, evaluate, and guide AI-generated code\" and flag errors in AI responses, alongside writing reference components.",
       "firstSeen": "2026-11-12T09:26:52.372Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 45,
       "cvMatchNote": "TypeScript/React/Angular code review for AI training; Angular fits, contract is unusual"
     },
@@ -3172,7 +3136,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-13T09:23:26.851Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 42,
       "cvMatchNote": "React/Vue accessibility-focused frontend; accessibility specialist, no Angular"
     },
@@ -3203,7 +3167,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-13T09:23:26.851Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 50,
       "cvMatchNote": "Senior React/Next.js/Node full stack owning websites and mentoring; stack mismatch"
     },
@@ -3234,7 +3198,7 @@
       "aiLevel": 3,
       "aiNote": "Requires \"practical experience using AI development tools to support coding, testing and code review\".",
       "firstSeen": "2026-11-13T09:23:26.851Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 82,
       "cvMatchNote": "C#/.NET, React/TypeScript, Azure DevOps/Service Bus contract; strong stack fit"
     },
@@ -3269,7 +3233,7 @@
       "aiLevel": 3,
       "aiNote": "Company value \"AI first: We use AI to move faster with higher-quality results... from engineering to growth\"; no specific tools named.",
       "firstSeen": "2026-11-13T14:26:40.093Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 42,
       "cvMatchNote": "Frontend-leaning JS/TS across web/desktop/mobile with real-time audio bonus; limited fit"
     },
@@ -3300,7 +3264,7 @@
         "LinkedIn search: Manchester"
       ],
       "firstSeen": "2026-11-14T09:11:43.631Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 70,
       "cvMatchNote": "Technical lead on TypeScript/Node/React or Angular with Jest/Playwright; lead and testing fit"
     },
@@ -3330,7 +3294,7 @@
         "LinkedIn search: Warrington"
       ],
       "firstSeen": "2026-11-14T09:11:43.631Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 25,
       "cvMatchNote": "Java/Snowflake/Kafka VP role with legacy .NET; poor fit"
     },
@@ -3360,7 +3324,7 @@
         "LinkedIn search: Manchester"
       ],
       "firstSeen": "2026-11-14T09:11:43.631Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 25,
       "cvMatchNote": "SC clearance, AWS/Node/Python; React or Angular noted but clearance blocker"
     },
@@ -3394,7 +3358,7 @@
       "aiLevel": 0,
       "aiNote": "Only \"AI First company\" in the benefits and an AI risk product; no stated use of AI coding tools",
       "firstSeen": "2026-11-15T09:32:19.783Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 28,
       "cvMatchNote": "Browser Web SDK/fingerprinting, explicitly not UI; niche"
     },
@@ -3428,7 +3392,7 @@
       "aiLevel": 3,
       "aiNote": "\"We actively encourage AI-assisted workflows\" e.g. GitHub Copilot to eliminate boilerplate, LLMs to bounce ideas around",
       "firstSeen": "2026-11-15T09:32:19.783Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 45,
       "cvMatchNote": "Principal Java/Spring full stack with React or Angular; principal level and Java-led"
     },
@@ -3462,7 +3426,7 @@
       "aiLevel": 3,
       "aiNote": "Asks for \"Hands-on AI development using modern tools and IDEs (e.g., Windsurf)\" and integrating AI into product workflows",
       "firstSeen": "2026-11-15T09:32:19.783Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 38,
       "cvMatchNote": "Java-heavy full stack, Angular secondary; poor backend fit"
     },
@@ -3493,7 +3457,7 @@
         "LinkedIn search: Warrington"
       ],
       "firstSeen": "2026-11-15T09:32:19.783Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 62,
       "cvMatchNote": "React/GraphQL/TypeScript with .NET/C# search services; partial stack fit, AWS serverless gap"
     },
@@ -3524,7 +3488,7 @@
         "LinkedIn search: Warrington"
       ],
       "firstSeen": "2026-11-15T09:32:19.783Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 15,
       "cvMatchNote": "SC/DV managing developer on AWS/Node/Python defence work; poor fit"
     },
@@ -3587,7 +3551,7 @@
       "aiNote": "\"Focus: AI-assisted software development\"; role uses \"Agentic AI tools such as Claude, Codex, and other AI agents to accelerate development\"; AI-tool experience wanted",
       "claudeMention": "\"use of Agentic AI tools such as Claude, Codex, and other AI agents to accelerate development\"",
       "firstSeen": "2026-11-16T14:05:54.047Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 30,
       "cvMatchNote": "Java backend with React micro frontends; Java-heavy"
     },
@@ -3820,7 +3784,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 35,
       "cvMatchNote": "React-based junior/mid web developer at £45k; below his level"
     },
@@ -3850,7 +3814,7 @@
       "aiLevel": 3,
       "aiNote": "Wants \"Hands-on AI development using modern tools and IDEs (e.g., Windsurf)\"; Windsurf listed in team tooling",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 28,
       "cvMatchNote": "Java-led SVP engineering leader; Angular nice-to-have only"
     },
@@ -3941,7 +3905,7 @@
       "aiNote": "Work \"directly with Agentic AI (e.g., Claude, Codex, and internal agents)\", defining specs and acceptance criteria \"for AI agents to generate code\", then reviewing, testing and shipping",
       "claudeMention": "\"work directly with Agentic AI (e.g., Claude, Codex, and internal agents)\"",
       "firstSeen": "2026-11-18T08:57:47.922Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 35,
       "cvMatchNote": "React micro frontends with Java Spring backend; Java-heavy"
     },
@@ -4087,7 +4051,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-18T13:57:46.891Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 52,
       "cvMatchNote": "React/TypeScript greenfield contract with front-end testing; React-only"
     },
@@ -4256,7 +4220,7 @@
       "aiLevel": 3,
       "aiNote": "\"You'll use AI coding tools in your day-to-day work\"; \"Confidence using AI coding tools in a commercial development workflow\" required.",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 35,
       "cvMatchNote": "Node/TypeScript backend with some Next.js; backend-led, no Angular/.NET"
     },
@@ -4288,7 +4252,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 85,
       "cvMatchNote": "C#/.NET, TypeScript with React or Angular, Azure, Bicep, CI/CD; very close fit (Government/Defence desirable only)"
     },
@@ -4319,7 +4283,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 90,
       "cvMatchNote": "Senior C#/.NET and Angular/React with Azure/Bicep, technical leadership; excellent fit"
     },
@@ -4350,7 +4314,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 28,
       "cvMatchNote": "Java full stack with multiple UI frameworks; Java-led"
     },
@@ -4471,7 +4435,7 @@
         "previous unpublished run"
       ],
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 30,
       "cvMatchNote": "React/Go experimentation platform with Kubernetes CRDs; stack mismatch"
     },
@@ -4688,7 +4652,7 @@
         "Reed search"
       ],
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 50,
       "cvMatchNote": "Technology-agnostic senior full stack needing SC eligibility; flexible stack but clearance step"
     },
@@ -4720,7 +4684,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 42,
       "cvMatchNote": "Accessibility-focused React/Vue front end; duplicate-style posting, no Angular"
     },
@@ -4752,40 +4716,9 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 52,
       "cvMatchNote": "React/TypeScript greenfield contract; React-only"
-    },
-    {
-      "id": "outsideir35-vAgjCQ16Tc",
-      "title": "Interim Senior Fullstack Engineer",
-      "company": "Not stated (OIR35+ listing)",
-      "location": "United Kingdom (fully remote)",
-      "region": "remote-uk",
-      "mode": "Remote",
-      "modeNote": "\"This remote position\"; \"United Kingdom (Remote)\"",
-      "contract": "Contract",
-      "contractNote": "listed outside IR35; £600/day",
-      "salary": "£600/day",
-      "posted": "2026-11-16",
-      "stack": "Backend and frontend application development; AWS, containers, CI/CD; Prometheus, Grafana or ELK (familiarity)",
-      "kind": "Adjacent",
-      "via": "Agency",
-      "source": "OutsideIR35",
-      "url": "https://outsideir35.org.uk/jobs/interim-senior-fullstack-engineer/vAgjCQ16Tc",
-      "notes": "Works with a founding team. Company name hidden unless unlocked.",
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "foundVia": [
-        "outsideir35.org.uk",
-        "OutsideIR35 search"
-      ],
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
-      "cvMatch": 30,
-      "cvMatchNote": "Interim senior full stack, JD read: Python/Node/Vue/Flutter/AWS and observability; poor stack fit"
     },
     {
       "id": "outsideir35-biw8dnmSAb",
@@ -4814,7 +4747,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 55,
       "cvMatchNote": "Senior Next.js/React/TypeScript front end with Azure/.NET beneficial; seniority fits, React-led"
     },
@@ -4845,7 +4778,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-21T20:40:04.725Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 32,
       "cvMatchNote": "Node/TypeScript/AWS serverless/MongoDB; stack mismatch"
     },
@@ -4939,7 +4872,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 58,
       "cvMatchNote": "Senior Next.js/React/TypeScript front-end architecture with .NET/Azure advantage; seniority and .NET fit"
     },
@@ -4969,7 +4902,7 @@
         "Reed search"
       ],
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 55,
       "cvMatchNote": "Lead front-end architect on React micro frontends; lead and micro-frontend experience fit, React/GTM focus"
     },
@@ -4999,7 +4932,7 @@
         "Reed search"
       ],
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 22,
       "cvMatchNote": "GenAI consulting with Python/LangChain; poor fit"
     },
@@ -5030,7 +4963,7 @@
       "aiLevel": 3,
       "aiNote": "\"AI and automation: Evaluate AI coding tools, build repeatable workflows, coach the team and measure the impact on delivery\"",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 60,
       "cvMatchNote": "Lead of two frontend devs on Umbraco and React; lead step-up and Umbraco experience fit, React-led"
     },
@@ -5062,7 +4995,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 50,
       "cvMatchNote": "Hands-on principal TS/React/Node/AWS; leadership fit, stack off"
     },
@@ -5093,7 +5026,7 @@
       "aiLevel": 3,
       "aiNote": "\"You'll use AI coding tools in your day-to-day work\"; confidence using AI coding tools in a commercial workflow required",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 32,
       "cvMatchNote": "Node/TypeScript/Next.js engineer; backend-led, no Angular/.NET"
     },
@@ -5124,7 +5057,7 @@
       "aiLevel": 2,
       "aiNote": "\"Interest in applying AI to the development lifecycle\"",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 40,
       "cvMatchNote": "React frontend with Go or C# backend; React and C# partial fit, casino domain"
     },
@@ -5155,7 +5088,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 52,
       "cvMatchNote": "Senior Next.js/React/TypeScript frontend, remote-first fintech; React-led"
     },
@@ -5185,7 +5118,7 @@
       "aiLevel": 2,
       "aiNote": "\"Experience in using AI tools for development (e.g., Codex, GitHub Copilot)\" listed as experience",
       "firstSeen": "2026-11-22T09:19:57.091Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 18,
       "cvMatchNote": "SC clearance, Node/Java/Terraform HMCTS contract; poor fit"
     },
@@ -5249,7 +5182,7 @@
         "Tavily"
       ],
       "firstSeen": "2026-11-23T08:57:59.680Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 50,
       "cvMatchNote": "Principal TS/React/Node front-end direction with testing; seniority high, stack React/Node"
     },
@@ -5315,7 +5248,7 @@
       "aiNote": "\"AI-first approach... agentic development\"; Claude Code as \"your default way of working\", reviewing and validating AI-generated output before merge",
       "claudeMention": "\"Our engineers use Claude Code daily\"",
       "firstSeen": "2026-11-23T13:54:41.305Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 58,
       "cvMatchNote": "Senior React/TypeScript with TDD and Claude Code mention; testing and AI tooling fit, React-led"
     },
@@ -5345,7 +5278,7 @@
       "aiLevel": 3,
       "aiNote": "Champion responsible AI adoption: \"promote approved AI tools and responsible usage patterns\", AI/developer productivity tooling, LLM APIs and agents",
       "firstSeen": "2026-11-23T13:54:41.305Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 32,
       "cvMatchNote": "Lead Python/React with LLM APIs and Kubernetes; lead fits, Python-led"
     },
@@ -5376,7 +5309,7 @@
       "aiNote": "\"Drive the adoption of AI tools and coding agents across the development lifecycle\"; practical Claude Code/Codex/Cursor experience required",
       "claudeMention": "\"Practical experience using Claude Code, Codex, and/or Cursor in real development environments\"",
       "firstSeen": "2026-11-23T13:54:41.305Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 55,
       "cvMatchNote": "Hands-on lead TypeScript/SQL/Azure with LLM APIs; lead and Azure fit, stack vague"
     },
@@ -5437,7 +5370,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-24T09:00:48.354Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 45,
       "cvMatchNote": "React/TypeScript data-visualisation frontend; React-only"
     },
@@ -5467,7 +5400,7 @@
       "aiLevel": 0,
       "aiNote": "Mentions LLMs/prompt engineering only as product skills to stand out, not AI coding tools",
       "firstSeen": "2026-11-24T09:00:48.354Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 20,
       "cvMatchNote": "Python/Java full stack at Fitch; poor fit"
     },
@@ -5497,7 +5430,7 @@
         "Tavily"
       ],
       "firstSeen": "2026-11-24T13:51:47.274Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 62,
       "cvMatchNote": "Full-stack JavaScript contract accepting React/Vue/Angular/Next with Node; contract-friendly, Node-led"
     },
@@ -5587,7 +5520,7 @@
       "aiLevel": 0,
       "aiNote": "No AI tooling for development mentioned; product work may \"explore opportunities for LLM integration, RAG, or vector databases\" (product side only).",
       "firstSeen": "2026-11-25T08:59:22.457Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 28,
       "cvMatchNote": "Python/React data consultancy contract; poor fit"
     },
@@ -5650,7 +5583,7 @@
       "aiNote": "Team \"focused on AI-native development\"; \"Utilize AI coding agents in daily development workflows\".",
       "claudeMention": "\"Hands-on experience with AI coding tools, including Claude Code, Codex, and Cursor\"",
       "firstSeen": "2026-11-26T08:50:54.242Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 42,
       "cvMatchNote": "TypeScript/SQL full stack with AI coding tools; stack vague, Claude Code use fits"
     },
@@ -5745,7 +5678,7 @@
       "aiNote": "\"Adopted an AI-first, agentic development lifecycle\"; AI coding assistants are \"a core part of your day-to-day development\", reviewing AI-generated code.",
       "claudeMention": "\"using tools such as Claude Code to enhance the way we design, build and deliver software\"",
       "firstSeen": "2026-11-27T09:00:51.389Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 58,
       "cvMatchNote": "Senior React/TypeScript with Claude Code and testing; AI tooling and testing fit, React not Angular"
     },
@@ -5776,7 +5709,7 @@
       "aiLevel": 2,
       "aiNote": "Business is \"exploring how AI can enhance both its products and engineering capabilities\"; role should \"identify opportunities to leverage AI\". No AI tools required.",
       "firstSeen": "2026-11-27T09:00:51.389Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 30,
       "cvMatchNote": "Principal React Native mobile lead; no mobile experience"
     },
@@ -5870,7 +5803,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-27T09:00:51.389Z",
-      "lastChecked": "2026-12-04T13:50:46.055Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 70,
       "cvMatchNote": "Full stack team lead on TypeScript/Node with React or Angular, testing; lead and Angular fit"
     },
@@ -5935,37 +5868,6 @@
       "cvMatchNote": "React/Next.js quote-form frontend with accessibility; React-only"
     },
     {
-      "id": "totaljobs-108392452",
-      "source": "Totaljobs",
-      "title": "Full Stack Developer",
-      "company": "Matalan",
-      "location": "Liverpool (Knowsley, L33)",
-      "region": "north-west",
-      "mode": "Office",
-      "modeNote": "listed \"On-site\"",
-      "contract": "Permanent",
-      "contractNote": "",
-      "salary": "Competitive",
-      "posted": "2026-11-27",
-      "stack": "TypeScript, React, Node.js, Azure, Azure SQL Server, Oracle PL/SQL, T-SQL, GitHub",
-      "via": "Direct",
-      "kind": "Adjacent",
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "notes": "In-house team replacing end-of-life buying, merchandising and supply-chain systems; React/Node UI plus database work.",
-      "url": "https://www.totaljobs.com/job/full-stack-developer/matalan-job108392452",
-      "foundVia": [
-        "Totaljobs search",
-        "CWJobs search"
-      ],
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-11-27T13:54:53.279Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
-      "cvMatch": 52,
-      "cvMatchNote": "TypeScript/React/Node with Azure SQL and T-SQL; SQL and Azure fit, React-led and Oracle PL/SQL"
-    },
-    {
       "id": "linkedin-4493887185",
       "source": "LinkedIn",
       "title": "AI-First Full-Stack Senior Product Engineer (AI, Web & Mobile)",
@@ -6022,7 +5924,7 @@
       "aiLevel": 0,
       "aiNote": "Builds an AI product (ELI) and lists 'AI experience' as essential, but no AI coding tools are mentioned for the work.",
       "firstSeen": "2026-11-28T09:21:47.823Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 92,
       "cvMatchNote": "C# backend with Angular and Azure full stack; near-perfect fit"
     },
@@ -6053,7 +5955,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-28T09:21:47.823Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 40,
       "cvMatchNote": "Accessibility-focused React/Vue front end; no Angular"
     },
@@ -6149,7 +6051,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-29T09:17:44.584Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 42,
       "cvMatchNote": "Senior full-stack TypeScript/React tech-lead contract on AWS serverless; lead and contract fit, AWS/Node-led"
     },
@@ -6179,7 +6081,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-11-29T09:17:44.584Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 30,
       "cvMatchNote": "Regulated TypeScript/React greenfield needing SC; stack and clearance off"
     },
@@ -6243,7 +6145,7 @@
       "aiLevel": 3,
       "aiNote": "Ideal candidate profile lists \"Spec and AI driven development\"",
       "firstSeen": "2026-11-30T14:07:42.671Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 88,
       "cvMatchNote": "Angular/TypeScript UI engineer contract with testing, Storybook and micro-frontends; strong fit (UI-level role)"
     },
@@ -6335,7 +6237,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-12-02T09:03:46.888Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 30,
       "cvMatchNote": "Python-led role with TypeScript/React; poor fit"
     },
@@ -6366,7 +6268,7 @@
       "aiNote": "Moving to an \"AI-native approach\" using AI coding assistants and agents across the lifecycle; review AI-generated output",
       "claudeMention": "\"experimenting with tools like Claude Code, Cursor or GitHub Copilot\"",
       "firstSeen": "2026-12-02T09:03:46.888Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 25,
       "cvMatchNote": "Mid-level PHP/Laravel/Vue full stack; below his level and off stack"
     },
@@ -6396,7 +6298,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-12-02T09:03:46.888Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 32,
       "cvMatchNote": "NHS experience essential, AWS and varied backend; missing requirements"
     },
@@ -6492,7 +6394,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-12-02T14:01:27.654Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 28,
       "cvMatchNote": "React Native startup mobile app; no mobile experience"
     },
@@ -6522,7 +6424,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-12-02T14:01:27.654Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 40,
       "cvMatchNote": "Frontend contract on bespoke framework for localisation work; framework unknown"
     },
@@ -6552,7 +6454,7 @@
       "aiLevel": 3,
       "aiNote": "Find ways to use \"LLMs, agentic framework and AI-Assisted SDLC practices\" to improve productivity; requires \"AI-assisted development tooling and Agentic frameworks\".",
       "firstSeen": "2026-12-03T08:56:08.665Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 60,
       "cvMatchNote": "VP-level Java Spring Boot full stack with Angular UIs; Angular fits, Java-led"
     },
@@ -6583,7 +6485,7 @@
       "aiLevel": 0,
       "aiNote": "",
       "firstSeen": "2026-12-03T08:56:08.665Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 15,
       "cvMatchNote": "SC/DV React government contract needing prior government experience; poor fit"
     },
@@ -6613,7 +6515,7 @@
         "Reed search"
       ],
       "firstSeen": "2026-12-03T13:55:25.825Z",
-      "lastChecked": "2026-12-07T08:54:21.916Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
       "cvMatch": 35,
       "cvMatchNote": "TypeScript/React with Python/GCP greenfield; stack mismatch"
     },
@@ -6800,9 +6702,233 @@
       "lastChecked": "2026-12-07T13:56:10.222Z",
       "cvMatch": 68,
       "cvMatchNote": "Lead role where Angular and C# are options alongside Java/Python/Go; lead fits, flexible stack"
+    },
+    {
+      "id": "outsideir35-iACefl8oHo",
+      "title": "Senior Front End Developer",
+      "company": "Not stated (OIR35 listing)",
+      "via": "Agency",
+      "location": "London (Remote)",
+      "region": "remote-uk",
+      "mode": "Remote",
+      "modeNote": "board lists Type: Remote; location \"London (Remote)\"",
+      "contract": "Contract",
+      "contractNote": "Outside IR35",
+      "salary": "£400-£450/day",
+      "posted": "2026-12-07",
+      "stack": "Next.js, React, TypeScript; Azure/.NET advantageous",
+      "kind": "Frontend",
+      "source": "OutsideIR35",
+      "url": "https://outsideir35.org.uk/jobs/senior-front-end-developer/iACefl8oHo",
+      "notes": "Greenfield customer-facing portal for a financial services organisation's digital transformation; shape front-end architecture and standards; secure API integration and auth. Company name hidden; agency vs direct not stated.",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "foundVia": [
+        "OutsideIR35 search"
+      ],
+      "aiLevel": 0,
+      "aiNote": "",
+      "cvMatch": 55,
+      "cvMatchNote": "Next.js/React/TS greenfield lead-ish FE; .NET/Azure and finance a plus, no Angular",
+      "firstSeen": "2026-12-08T09:01:21.240Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z"
+    },
+    {
+      "id": "outsideir35-iFfksGibrb",
+      "title": "Full Stack Developer",
+      "company": "Not stated (OIR35 listing)",
+      "via": "Agency",
+      "location": "Greater Lincoln Area (Remote)",
+      "region": "remote-uk",
+      "mode": "Remote",
+      "modeNote": "board lists Type: Remote; location \"Greater Lincoln Area (Remote)\"",
+      "contract": "Contract",
+      "contractNote": "Outside IR35",
+      "salary": "Not stated",
+      "posted": "2026-12-08",
+      "stack": "TypeScript, React, modern CSS, Node.js, PostgreSQL, Docker, GitHub Actions",
+      "kind": "Adjacent",
+      "source": "OutsideIR35",
+      "url": "https://outsideir35.org.uk/jobs/full-stack-developer/iFfksGibrb",
+      "notes": "Secure-environment project building a TypeScript codebase front and back end; WCAG 2.2 AA UIs; containerised deployments. Likely the same role as an Experis UK 'Full Stack Developer' Greater Lincoln Area LinkedIn ad (4499828014) that could not be read (429). Company name hidden; agency vs direct not stated.",
+      "clearance": "SC",
+      "clearanceNote": "\"Current SC Clearance or higher and sole British Citizenship\"",
+      "foundVia": [
+        "OutsideIR35 search"
+      ],
+      "aiLevel": 0,
+      "aiNote": "",
+      "cvMatch": 28,
+      "cvMatchNote": "React/Node TS full stack; current SC and sole British citizenship required",
+      "firstSeen": "2026-12-08T09:01:21.240Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z"
+    },
+    {
+      "id": "totaljobs-108437377",
+      "title": "Senior Software Engineer",
+      "company": "Northrop Grumman UK",
+      "via": "Direct",
+      "location": "Manchester, Greater Manchester",
+      "region": "north-west",
+      "mode": "Hybrid",
+      "modeNote": "\"Flexible and hybrid working options\"; listed Hybrid; travel 10%",
+      "contract": "Permanent",
+      "contractNote": "",
+      "salary": "£44,100 - £66,100",
+      "posted": "2026-12-07",
+      "stack": "Backend (Java Spring Boot, Maven, Python) or frontend (JavaScript/TypeScript, React, npm); CI/CD, Kubernetes, Docker, AWS; SQL/Elasticsearch/MongoDB",
+      "kind": "Adjacent",
+      "source": "Totaljobs",
+      "url": "https://www.totaljobs.com/job/senior-software-engineer/northrop-grumman-uk-job108437377",
+      "notes": "Defence software role; experience in backend or frontend ecosystem. UK citizenship required. A near-identical second posting exists (totaljobs-108437376).",
+      "clearance": "DV",
+      "clearanceNote": "\"must currently hold the highest level of UK Government security clearance\"; UK national",
+      "foundVia": [
+        "Totaljobs search"
+      ],
+      "aiLevel": 0,
+      "aiNote": "",
+      "cvMatch": 22,
+      "cvMatchNote": "React/TS option but Java/Python-leaning and current top-level clearance needed",
+      "firstSeen": "2026-12-08T09:01:21.240Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z"
+    },
+    {
+      "id": "totaljobs-108437376",
+      "title": "Senior Software Engineer",
+      "company": "Northrop Grumman UK",
+      "via": "Direct",
+      "location": "Manchester, Greater Manchester",
+      "region": "north-west",
+      "mode": "Hybrid",
+      "modeNote": "\"Manchester – hybrid\"; travel 10%",
+      "contract": "Permanent",
+      "contractNote": "",
+      "salary": "£44,000 - £66,000 DOE",
+      "posted": "2026-12-07",
+      "stack": "Backend (Java Spring Boot, Maven, Python) or frontend (JS/TS, React, npm); Jenkins, Kubernetes, Docker, AWS; SQL/Elasticsearch/MongoDB",
+      "kind": "Adjacent",
+      "source": "Totaljobs",
+      "url": "https://www.totaljobs.com/job/senior-software-engineer/northrop-grumman-uk-job108437376",
+      "notes": "Defence software role with team-leadership element. UK citizenship required. Near-identical to totaljobs-108437377.",
+      "clearance": "DV",
+      "clearanceNote": "\"must currently hold the highest level of UK Government clearance\"; also \"able to gain and maintain\"",
+      "foundVia": [
+        "Totaljobs search"
+      ],
+      "aiLevel": 0,
+      "aiNote": "",
+      "cvMatch": 22,
+      "cvMatchNote": "React/TS option but Java/Python-leaning and current top-level clearance needed",
+      "firstSeen": "2026-12-08T09:01:21.240Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z"
     }
   ],
   "closed": [
+    {
+      "id": "linkedin-4488186318",
+      "source": "LinkedIn",
+      "url": "https://uk.linkedin.com/jobs/view/job-4488186318",
+      "posted": "2026-11-06",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "contractNote": "listed full-time",
+      "modeNote": "Hybrid 50% home/office",
+      "notes": "Leads the design system from Alderley Park. Distinct from the existing Royal London senior front-end listing.",
+      "title": "Lead Front End Developer",
+      "company": "Royal London",
+      "via": "Direct",
+      "location": "Alderley Edge, Cheshire",
+      "region": "north-west",
+      "mode": "Hybrid",
+      "contract": "Not stated",
+      "salary": "Not stated",
+      "stack": "JavaScript, UI frameworks, Angular integration",
+      "kind": "Frontend",
+      "foundVia": [
+        "LinkedIn search Manchester frontend",
+        "LinkedIn search Liverpool frontend 24h",
+        "LinkedIn search Manchester angular 24h",
+        "LinkedIn search Warrington 24h",
+        "LinkedIn search Manchester frontend 24h",
+        "LinkedIn search remote UK typescript 24h",
+        "Tavily"
+      ],
+      "aiLevel": 0,
+      "aiNote": "",
+      "firstSeen": "2026-11-07T11:36:39.956Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
+      "cvMatch": 75,
+      "cvMatchNote": "Lead front end on a design system with Angular integration; lead fit, framework detail thin (scored from summary only; LinkedIn returned 429 twice)",
+      "closedAt": "2026-12-08T09:01:21.240Z",
+      "closedReason": "page says \"No longer accepting applications\""
+    },
+    {
+      "id": "outsideir35-vAgjCQ16Tc",
+      "title": "Interim Senior Fullstack Engineer",
+      "company": "Not stated (OIR35+ listing)",
+      "location": "United Kingdom (fully remote)",
+      "region": "remote-uk",
+      "mode": "Remote",
+      "modeNote": "\"This remote position\"; \"United Kingdom (Remote)\"",
+      "contract": "Contract",
+      "contractNote": "listed outside IR35; £600/day",
+      "salary": "£600/day",
+      "posted": "2026-11-16",
+      "stack": "Backend and frontend application development; AWS, containers, CI/CD; Prometheus, Grafana or ELK (familiarity)",
+      "kind": "Adjacent",
+      "via": "Agency",
+      "source": "OutsideIR35",
+      "url": "https://outsideir35.org.uk/jobs/interim-senior-fullstack-engineer/vAgjCQ16Tc",
+      "notes": "Works with a founding team. Company name hidden unless unlocked.",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "foundVia": [
+        "outsideir35.org.uk",
+        "OutsideIR35 search"
+      ],
+      "aiLevel": 0,
+      "aiNote": "",
+      "firstSeen": "2026-11-21T20:40:04.725Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
+      "cvMatch": 30,
+      "cvMatchNote": "Interim senior full stack, JD read: Python/Node/Vue/Flutter/AWS and observability; poor stack fit",
+      "closedAt": "2026-12-08T09:01:21.240Z",
+      "closedReason": "page says \"no longer accepting applications\""
+    },
+    {
+      "id": "totaljobs-108392452",
+      "source": "Totaljobs",
+      "title": "Full Stack Developer",
+      "company": "Matalan",
+      "location": "Liverpool (Knowsley, L33)",
+      "region": "north-west",
+      "mode": "Office",
+      "modeNote": "listed \"On-site\"",
+      "contract": "Permanent",
+      "contractNote": "",
+      "salary": "Competitive",
+      "posted": "2026-11-27",
+      "stack": "TypeScript, React, Node.js, Azure, Azure SQL Server, Oracle PL/SQL, T-SQL, GitHub",
+      "via": "Direct",
+      "kind": "Adjacent",
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "notes": "In-house team replacing end-of-life buying, merchandising and supply-chain systems; React/Node UI plus database work.",
+      "url": "https://www.totaljobs.com/job/full-stack-developer/matalan-job108392452",
+      "foundVia": [
+        "Totaljobs search",
+        "CWJobs search"
+      ],
+      "aiLevel": 0,
+      "aiNote": "",
+      "firstSeen": "2026-11-27T13:54:53.279Z",
+      "lastChecked": "2026-12-08T09:01:21.240Z",
+      "cvMatch": 52,
+      "cvMatchNote": "TypeScript/React/Node with Azure SQL and T-SQL; SQL and Azure fit, React-led and Oracle PL/SQL",
+      "closedAt": "2026-12-08T09:01:21.240Z",
+      "closedReason": "HTTP 410"
+    },
     {
       "clearance": "None stated",
       "clearanceNote": "",
@@ -17991,131 +18117,6 @@
       "firstSeen": "2026-11-06T16:48:39.574Z",
       "closedAt": "2026-11-08T09:29:30.573Z",
       "closedReason": "page says \"no longer accepting applications\""
-    },
-    {
-      "id": "linkedin-4488716843",
-      "title": "Staff Full Stack Engineer (Contract)",
-      "company": "Owen Thomas (client not named)",
-      "via": "Agency",
-      "location": "United Kingdom (remote)",
-      "region": "remote-uk",
-      "mode": "Remote",
-      "modeNote": "Fully remote (UK-based)",
-      "contract": "Contract",
-      "contractNote": "12 months, outside IR35",
-      "salary": "£500–£600+/day",
-      "posted": "2026-11-07",
-      "stack": "Rust, Java, React, TypeScript, Python",
-      "kind": "Adjacent",
-      "source": "LinkedIn",
-      "url": "https://uk.linkedin.com/jobs/view/job-4488716843",
-      "notes": "Same UK-remote staff contract as linkedin-4488718355, which closed during this check. Rust and Java primary; React and Python secondary.",
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "foundVia": [
-        "LinkedIn search Manchester frontend 24h",
-        "LinkedIn search remote UK fullstack 24h",
-        "LinkedIn search remote UK react 24h",
-        "LinkedIn search: remote UK",
-        "LinkedIn search: Preston"
-      ],
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-11-07T15:53:37.448Z",
-      "closedAt": "2026-11-07T17:29:45.047Z",
-      "closedReason": "page says \"No longer accepting applications\""
-    },
-    {
-      "id": "reed-57404481",
-      "title": "Senior Software Developer",
-      "company": "Inspire People (client: The Insolvency Service)",
-      "via": "Agency",
-      "location": "Manchester (or other listed UK hubs)",
-      "region": "north-west",
-      "mode": "Hybrid",
-      "modeNote": "Flexible hybrid from 9 UK locations including Manchester; expect 60% of working time in one of the offices",
-      "contract": "Permanent",
-      "contractNote": "permanent",
-      "salary": "£48,429–£57,722",
-      "posted": "2026-09-29",
-      "stack": "C#, .NET, Azure, modern web applications",
-      "kind": "Adjacent",
-      "source": "Reed",
-      "url": "https://www.reed.co.uk/jobs/senior-software-developer/57404481",
-      "notes": "Digital Services team modernising public digital services; Civil Service benefits.",
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "foundVia": [
-        "Reed search",
-        "Reed search: ang-manc",
-        "Reed search: warrington frontend-developer",
-        "Reed search: preston front-end-developer",
-        "Reed search: warrington front-end-developer",
-        "Reed search: manchester react-developer",
-        "Reed search: preston react-developer",
-        "Reed search: warrington react-developer",
-        "Reed search: blackburn react-developer",
-        "Reed search: blackburn vue-developer",
-        "Reed search: manchester full-stack-developer",
-        "Reed search: blackburn full-stack-developer",
-        "Reed search: manchester typescript-developer",
-        "Reed search: blackburn typescript-developer",
-        "Reed search: preston javascript-developer",
-        "Reed search: warrington javascript-developer",
-        "Reed search: blackburn javascript-developer",
-        "Reed search: preston frontend-developer",
-        "Reed search: manchester front-end-developer",
-        "Reed search: manchester angular-developer",
-        "Reed search: preston angular-developer",
-        "Reed search: warrington angular-developer",
-        "Reed search: manchester vue-developer",
-        "Reed search: preston vue-developer",
-        "Reed search: warrington vue-developer",
-        "Reed search: warrington full-stack-developer",
-        "Reed search: preston typescript-developer",
-        "Reed search: warrington typescript-developer",
-        "Reed search: manchester javascript-developer",
-        "Reed search: manchester web-developer",
-        "Reed search: preston web-developer",
-        "Reed search: warrington web-developer"
-      ],
-      "aiLevel": 0,
-      "aiNote": "",
-      "firstSeen": "2026-11-06T08:25:45.144Z",
-      "closedAt": "2026-11-07T15:53:37.448Z",
-      "closedReason": "HTTP 404"
-    },
-    {
-      "source": "LinkedIn",
-      "url": "https://uk.linkedin.com/jobs/view/job-4488718355",
-      "posted": "2026-11-07",
-      "foundVia": [
-        "LinkedIn search Manchester frontend 24h",
-        "LinkedIn search remote UK front end 24h",
-        "LinkedIn search remote UK frontend 24h",
-        "LinkedIn search remote UK typescript 24h"
-      ],
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "contractNote": "12 months, outside IR35",
-      "modeNote": "Fully remote (UK-based)",
-      "notes": "Rust and Java are primary; React and Python are secondary. Customer-facing React applications.",
-      "aiLevel": 0,
-      "aiNote": "",
-      "id": "linkedin-4488718355",
-      "title": "Staff Full Stack Engineer (Contract)",
-      "company": "Owen Thomas (client not named)",
-      "via": "Agency",
-      "location": "United Kingdom (remote)",
-      "region": "remote-uk",
-      "mode": "Remote",
-      "contract": "Contract",
-      "salary": "£500–£600+/day",
-      "stack": "Rust, Java, React, TypeScript, Python",
-      "kind": "Adjacent",
-      "firstSeen": "2026-11-07T13:25:37.403Z",
-      "closedAt": "2026-11-07T15:27:14.938Z",
-      "closedReason": "page says \"No longer accepting applications\""
     }
   ]
 }
