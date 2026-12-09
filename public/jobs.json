@@ -1,6 +1,6 @@
 {
   "$schema": "./jobs.schema.json",
-  "updatedAt": "2026-12-09T09:09:19.559Z",
+  "updatedAt": "2026-12-09T11:10:51.693Z",
   "region": "North West England plus remote UK",
   "sources": {
     "searched": [
@@ -18,7 +18,7 @@
       "Technojobs"
     ],
     "counts": {
-      "LinkedIn": 124,
+      "LinkedIn": 123,
       "Totaljobs": 35,
       "Reed": 19,
       "OutsideIR35": 15,
@@ -549,41 +549,6 @@
       "lastChecked": "2026-12-08T13:58:38.401Z",
       "cvMatch": 50,
       "cvMatchNote": "React/Next.js/TypeScript with Azure; component library and tests fit, React not Angular"
-    },
-    {
-      "clearance": "None stated",
-      "clearanceNote": "",
-      "company": "BNY",
-      "contract": "Not stated",
-      "contractNote": "listed full-time",
-      "id": "linkedin-4441993066",
-      "kind": "Adjacent",
-      "location": "Manchester",
-      "mode": "Not stated",
-      "modeNote": "",
-      "notes": "Vice President level full-stack role: Angular/TypeScript front end with Java Spring Boot microservices.",
-      "posted": "2026-11-01",
-      "region": "north-west",
-      "salary": "Not stated",
-      "source": "LinkedIn",
-      "stack": "Angular, TypeScript, HTML, CSS, JavaScript, Java, Spring Boot, CosmosDB, Kafka",
-      "title": "Vice President, Full-Stack Engineer",
-      "url": "https://uk.linkedin.com/jobs/view/vice-president-full-stack-engineer-at-bny-4441993066",
-      "via": "Direct",
-      "foundVia": [
-        "LinkedIn search: Liverpool",
-        "LinkedIn search: Manchester",
-        "LinkedIn search: remote UK",
-        "LinkedIn search: Warrington",
-        "LinkedIn search: Preston",
-        "LinkedIn search Manchester vue"
-      ],
-      "aiLevel": 0,
-      "aiNote": "Only a company-wide line about teams harnessing AI; nothing on AI use in development",
-      "firstSeen": "2026-11-02T08:18:37.626Z",
-      "lastChecked": "2026-12-08T13:58:38.401Z",
-      "cvMatch": 62,
-      "cvMatchNote": "Angular/TypeScript front end fits, but VP-level with Java Spring Boot/Kafka backend"
     },
     {
       "id": "linkedin-4485772456",
@@ -6550,6 +6515,43 @@
     }
   ],
   "closed": [
+    {
+      "clearance": "None stated",
+      "clearanceNote": "",
+      "company": "BNY",
+      "contract": "Not stated",
+      "contractNote": "listed full-time",
+      "id": "linkedin-4441993066",
+      "kind": "Adjacent",
+      "location": "Manchester",
+      "mode": "Not stated",
+      "modeNote": "",
+      "notes": "Vice President level full-stack role: Angular/TypeScript front end with Java Spring Boot microservices.",
+      "posted": "2026-11-01",
+      "region": "north-west",
+      "salary": "Not stated",
+      "source": "LinkedIn",
+      "stack": "Angular, TypeScript, HTML, CSS, JavaScript, Java, Spring Boot, CosmosDB, Kafka",
+      "title": "Vice President, Full-Stack Engineer",
+      "url": "https://uk.linkedin.com/jobs/view/vice-president-full-stack-engineer-at-bny-4441993066",
+      "via": "Direct",
+      "foundVia": [
+        "LinkedIn search: Liverpool",
+        "LinkedIn search: Manchester",
+        "LinkedIn search: remote UK",
+        "LinkedIn search: Warrington",
+        "LinkedIn search: Preston",
+        "LinkedIn search Manchester vue"
+      ],
+      "aiLevel": 0,
+      "aiNote": "Only a company-wide line about teams harnessing AI; nothing on AI use in development",
+      "firstSeen": "2026-11-02T08:18:37.626Z",
+      "lastChecked": "2026-12-08T13:58:38.401Z",
+      "cvMatch": 62,
+      "cvMatchNote": "Angular/TypeScript front end fits, but VP-level with Java Spring Boot/Kafka backend",
+      "closedAt": "2026-12-09T11:10:51.693Z",
+      "closedReason": "Duplicate of newer BNY listing totaljobs-108413255 (Vice President, Full-Stack Engineer, posted 2026-12-02); Ian asked to keep the most recent and remove older duplicates (9 Dec 2026)."
+    },
     {
       "id": "linkedin-4488780077",
       "title": "Senior Software Engineer",
