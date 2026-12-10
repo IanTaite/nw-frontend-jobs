@@ -29,10 +29,8 @@ test.describe('job list', () => {
   }) => {
     await jobList.goto();
 
-    await expect(page).toHaveTitle('Frontend Developer roles – North West England plus remote UK');
-    await expect(jobList.heading).toHaveText(
-      'Frontend Developer roles – North West England plus remote UK',
-    );
+    await expect(page).toHaveTitle('Job Finder - North West England plus Remote UK');
+    await expect(jobList.heading).toHaveText('Job Finder - North West England plus Remote UK');
     await expect(page.getByRole('banner')).toContainText(
       'Roles based in North West England, plus fully remote roles open to UK residents.',
     );

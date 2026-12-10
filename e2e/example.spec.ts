@@ -4,5 +4,5 @@ test('has title', async ({ page }) => {
   await page.goto('/');
 
   // Expect a title "to contain" a substring.
-  await expect(page).toHaveTitle(/Frontend Developer roles/);
+  await expect(page).toHaveTitle(/Job Finder - North West England plus Remote UK/);
 });
